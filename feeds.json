@@ -1,38 +1,92 @@
 {
- "updated": "2026-11-28T20:03:03.541Z",
+ "updated": "2026-11-29T01:15:59.430Z",
  "items": [
   {
-   "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-   "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+   "title": "Can the US regain influence in the Sahel?",
+   "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-11-28T19:17:10.000Z"
+   "date": "2026-11-29T00:49:29.000Z"
   },
   {
-   "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-   "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-11-28T18:48:52.000Z"
+   "date": "2026-11-29T00:25:48.000Z"
   },
   {
-   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-   "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+   "title": "Lua as a Query Language",
+   "link": "https://remy.wang/blog/lua-ql.html",
+   "source": "Hacker News",
+   "date": "2026-11-29T00:09:06.000Z"
+  },
+  {
+   "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-11-29T00:00:47.000Z"
+  },
+  {
+   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-11-28T23:57:47.000Z"
+  },
+  {
+   "title": "Miraculous rescue of boy from borehole in Indonesia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-11-28T23:53:41.000Z"
+  },
+  {
+   "title": "Neo-Nazi organisation marches through Sweden’s capital",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-11-28T23:37:11.000Z"
+  },
+  {
+   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "link": "https://github.com/Zabaca/peat",
+   "source": "Hacker News",
+   "date": "2026-11-28T22:39:20.000Z"
+  },
+  {
+   "title": "Leaked Rosstat data reveals 500k Russian war dead",
+   "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+   "source": "Hacker News",
+   "date": "2026-11-28T22:36:06.000Z"
+  },
+  {
+   "title": "PocketBase has moved off GitHub",
+   "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "source": "Hacker News",
+   "date": "2026-11-28T22:12:15.000Z"
+  },
+  {
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
    "source": "Guardian World",
-   "date": "2026-11-28T18:44:41.000Z"
+   "date": "2026-11-28T21:47:53.000Z"
   },
   {
-   "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-   "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-11-28T18:27:22.000Z"
+   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+   "link": "https://trost.co/venndetta/",
+   "source": "Hacker News",
+   "date": "2026-11-28T21:47:13.000Z"
   },
   {
-   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-   "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-11-28T18:06:10.000Z"
+   "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+   "link": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+   "source": "Euronews",
+   "date": "2026-11-28T21:42:17.000Z"
   },
   {
-   "title": "Netanyahu willing to let Eisenkot serve first as PM in unity government",
+   "title": "The importance of understanding what the fuck is going on",
+   "link": "https://blog.jsbarretto.com/post/understanding",
+   "source": "Hacker News",
+   "date": "2026-11-28T21:41:36.000Z"
+  },
+  {
+   "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
    "link": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
    "source": "Euronews",
    "date": "2026-11-28T18:02:22.000Z"
@@ -42,54 +96,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-11-28T18:01:05.000Z"
-  },
-  {
-   "title": "5.0 Earthquake West of LA",
-   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-   "source": "Hacker News",
-   "date": "2026-11-28T17:53:53.000Z"
-  },
-  {
-   "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-   "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-   "source": "Hacker News",
-   "date": "2026-11-28T17:53:02.000Z"
-  },
-  {
-   "title": "Patrick Collison you are WRONG about street furniture!!!",
-   "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-   "source": "Hacker News",
-   "date": "2026-11-28T17:49:13.000Z"
-  },
-  {
-   "title": "The race is not inevitable",
-   "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
-   "source": "Hacker News",
-   "date": "2026-11-28T17:45:23.000Z"
-  },
-  {
-   "title": "Dozens reported killed in series of Myanmar air attacks",
-   "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-11-28T17:29:28.000Z"
-  },
-  {
-   "title": "Computer Disease",
-   "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-   "source": "Hacker News",
-   "date": "2026-11-28T17:12:25.000Z"
-  },
-  {
-   "title": "1984 Hosting services are currently being brought back online",
-   "link": "https://1984.hosting/",
-   "source": "Hacker News",
-   "date": "2026-11-28T17:11:34.000Z"
-  },
-  {
-   "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-   "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-11-28T17:07:44.000Z"
   },
   {
    "title": "Latest news bulletin | November 28th, 2026 – Evening",
@@ -132,12 +138,6 @@
    "link": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported",
    "source": "Euronews",
    "date": "2026-11-28T11:06:45.000Z"
-  },
-  {
-   "title": "Latest news bulletin | November 28th, 2026 – Midday",
-   "link": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-midday",
-   "source": "Euronews",
-   "date": "2026-11-28T11:00:15.000Z"
   },
   {
    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",

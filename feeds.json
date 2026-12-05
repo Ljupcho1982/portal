@@ -1,83 +1,137 @@
 {
- "updated": "2026-12-05T09:04:58.928Z",
+ "updated": "2026-12-05T18:01:29.885Z",
  "items": [
+  {
+   "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
+   "link": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
+   "source": "Euronews",
+   "date": "2026-12-05T17:55:21.000Z"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "source": "Hacker News",
+   "date": "2026-12-05T17:24:50.000Z"
+  },
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "source": "Hacker News",
+   "date": "2026-12-05T17:22:31.000Z"
+  },
+  {
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T17:18:22.000Z"
+  },
+  {
+   "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+   "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-05T17:15:37.000Z"
+  },
+  {
+   "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+   "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-05T17:04:52.000Z"
+  },
+  {
+   "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+   "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-05T17:00:39.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 5th, 2026 – Evening",
+   "link": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-evening",
+   "source": "Euronews",
+   "date": "2026-12-05T17:00:26.000Z"
+  },
+  {
+   "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+   "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-05T16:51:11.000Z"
+  },
+  {
+   "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-05T16:35:31.000Z"
+  },
+  {
+   "title": "ICE officers shoot and critically injure Texas man",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-05T16:22:01.000Z"
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "link": "https://mistral.ai/products/vibe/",
+   "source": "Hacker News",
+   "date": "2026-12-05T15:38:36.000Z"
+  },
+  {
+   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "source": "Hacker News",
+   "date": "2026-12-05T15:34:07.000Z"
+  },
+  {
+   "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+   "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+   "source": "Hacker News",
+   "date": "2026-12-05T14:34:08.000Z"
+  },
+  {
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "source": "Hacker News",
+   "date": "2026-12-05T14:23:49.000Z"
+  },
+  {
+   "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
+   "link": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
+   "source": "Euronews",
+   "date": "2026-12-05T13:49:23.000Z"
+  },
+  {
+   "title": "Uzbekistan’s ruling party adopts new name, leadership and programme",
+   "link": "https://www.euronews.com/2026/12/05/uzbekistans-ruling-party-adopts-new-name-leadership-and-programme",
+   "source": "Euronews",
+   "date": "2026-12-05T13:09:30.000Z"
+  },
   {
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-05T08:40:39.000Z"
+   "date": "2026-12-05T12:28:39.000Z"
   },
   {
-   "title": "Attack on Canadian-operated mining project in Pakistan kills five",
-   "link": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
+   "title": "Qatar and partners are doing 'everything we can' to push peace process, as Doha Forum opens",
+   "link": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
    "source": "Euronews",
-   "date": "2026-12-05T08:35:30.000Z"
+   "date": "2026-12-05T11:59:30.000Z"
   },
   {
-   "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
-   "link": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-05T08:31:15.000Z"
-  },
-  {
-   "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-05T08:27:25.000Z"
-  },
-  {
-   "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
-   "link": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-05T08:17:15.000Z"
-  },
-  {
-   "title": "Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations",
-   "link": "https://www.euronews.com/video/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations",
+   "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+   "link": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
    "source": "Euronews",
-   "date": "2026-12-05T08:15:03.000Z"
+   "date": "2026-12-05T11:33:51.000Z"
   },
   {
-   "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-   "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-05T08:01:58.000Z"
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T10:59:40.000Z"
   },
   {
-   "title": "Czech Republic: Devils and Grim Reapers join St Nicholas in ancient tradition",
-   "link": "https://www.euronews.com/video/2026/12/05/czech-republic-devils-and-grim-reapers-join-st-nicholas-in-ancient-tradition",
-   "source": "Euronews",
-   "date": "2026-12-05T07:34:48.000Z"
-  },
-  {
-   "title": "Massive fire engulfs St. Louis warehouse in US",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-05T07:31:48.000Z"
-  },
-  {
-   "title": "Former US security adviser Bolton sentenced to six months in prison",
-   "link": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison",
-   "source": "Euronews",
-   "date": "2026-12-05T07:30:28.000Z"
-  },
-  {
-   "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-   "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-05T06:59:57.000Z"
-  },
-  {
-   "title": "Google Play Integrity locks out alternative operating systems",
-   "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-   "source": "Hacker News",
-   "date": "2026-12-05T06:44:19.000Z"
-  },
-  {
-   "title": "Drone boat rescues pilot after F-16 goes down near Iran",
-   "link": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
-   "source": "Euronews",
-   "date": "2026-12-05T06:35:29.000Z"
+   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T10:04:08.000Z"
   },
   {
    "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
@@ -86,70 +140,16 @@
    "date": "2026-12-05T06:33:58.000Z"
   },
   {
-   "title": "NSA, NIST, and post-quantum cryptography",
-   "link": "https://blog.cr.yp.to/20220805-nsa.html",
-   "source": "Hacker News",
-   "date": "2026-12-05T06:29:36.000Z"
-  },
-  {
    "title": "Highway tunnel fire in China kills 26, state media reports",
    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-05T06:05:38.000Z"
   },
   {
-   "title": "Latest news bulletin | December 5th, 2026 – Morning",
-   "link": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-morning",
-   "source": "Euronews",
-   "date": "2026-12-05T06:00:32.000Z"
-  },
-  {
-   "title": "Pipedream Cybersecurity Incident",
-   "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
-   "source": "Hacker News",
-   "date": "2026-12-05T05:43:42.000Z"
-  },
-  {
-   "title": "FreeHand",
-   "link": "https://microsoft.github.io/FreeHand/",
-   "source": "Hacker News",
-   "date": "2026-12-05T05:29:40.000Z"
-  },
-  {
-   "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-   "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-05T05:25:10.000Z"
-  },
-  {
-   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-   "link": "https://bspicesim.com/",
-   "source": "Hacker News",
-   "date": "2026-12-05T04:52:49.000Z"
-  },
-  {
-   "title": "What broke when I enabled PQC for Git and SSH",
-   "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-   "source": "Hacker News",
-   "date": "2026-12-05T04:34:53.000Z"
-  },
-  {
    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-05T03:48:08.000Z"
-  },
-  {
-   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-05T03:44:06.000Z"
-  },
-  {
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T19:02:19.000Z"
   },
   {
    "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",

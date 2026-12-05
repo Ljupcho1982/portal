@@ -1,35 +1,131 @@
 {
- "updated": "2026-12-04T17:58:55.227Z",
+ "updated": "2026-12-05T00:58:22.342Z",
  "items": [
   {
-   "title": "Israeli army kills at least four people near southern Syria buffer zone",
-   "link": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+   "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-04T17:37:57.000Z"
+   "date": "2026-12-05T00:00:00.000Z"
   },
   {
-   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T17:30:48.000Z"
-  },
-  {
-   "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-   "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+   "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+   "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-04T17:14:47.000Z"
+   "date": "2026-12-04T23:47:16.000Z"
   },
   {
-   "title": "Icewind Dale",
-   "link": "https://www.filfre.net/2026/12/icewind-dale/",
+   "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-04T23:45:38.000Z"
+  },
+  {
+   "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+   "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-04T23:02:12.000Z"
+  },
+  {
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
    "source": "Hacker News",
-   "date": "2026-12-04T17:08:25.000Z"
+   "date": "2026-12-04T22:28:51.000Z"
+  },
+  {
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T22:26:29.000Z"
+  },
+  {
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "source": "Hacker News",
+   "date": "2026-12-04T22:12:40.000Z"
+  },
+  {
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "source": "Hacker News",
+   "date": "2026-12-04T22:01:24.000Z"
+  },
+  {
+   "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-04T21:50:58.000Z"
+  },
+  {
+   "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-04T21:35:44.000Z"
+  },
+  {
+   "title": "US Supreme Court refuses to halt execution of military base shooter",
+   "link": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
+   "source": "Euronews",
+   "date": "2026-12-04T21:30:28.000Z"
+  },
+  {
+   "title": "Post-Quantum GitHub SSH",
+   "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+   "source": "Hacker News",
+   "date": "2026-12-04T21:29:43.000Z"
+  },
+  {
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "source": "Hacker News",
+   "date": "2026-12-04T21:25:29.000Z"
   },
   {
    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-04T17:01:21.000Z"
+   "date": "2026-12-04T21:14:42.000Z"
+  },
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T21:13:36.000Z"
+  },
+  {
+   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "link": "https://offlaneai.com/",
+   "source": "Hacker News",
+   "date": "2026-12-04T20:58:12.000Z"
+  },
+  {
+   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T19:02:19.000Z"
+  },
+  {
+   "title": "Brazilian president warns Mercosur allies over independent trade deals",
+   "link": "https://www.euronews.com/2026/12/04/brazilian-president-warns-mercosur-allies-over-independent-trade-deals",
+   "source": "Euronews",
+   "date": "2026-12-04T18:49:26.000Z"
+  },
+  {
+   "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+   "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+   "source": "Guardian World",
+   "date": "2026-12-04T18:38:47.000Z"
+  },
+  {
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T18:34:47.000Z"
+  },
+  {
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T18:19:52.000Z"
   },
   {
    "title": "Latest news bulletin | December 4th, 2026 – Evening",
@@ -38,70 +134,10 @@
    "date": "2026-12-04T17:00:26.000Z"
   },
   {
-   "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-04T16:59:17.000Z"
-  },
-  {
    "title": "Eisenkot promises new Israel government next week without Netanyahu",
    "link": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
    "source": "Euronews",
    "date": "2026-12-04T16:47:59.000Z"
-  },
-  {
-   "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-   "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-   "source": "Hacker News",
-   "date": "2026-12-04T16:47:29.000Z"
-  },
-  {
-   "title": "NSA releases unprecedented alert about cyber security",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-04T16:44:09.000Z"
-  },
-  {
-   "title": "AI Victory Conditions",
-   "link": "https://cottageindustry.ai/p/victory-conditions",
-   "source": "Hacker News",
-   "date": "2026-12-04T16:42:32.000Z"
-  },
-  {
-   "title": "The spectrum between coding and vibe coding",
-   "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-   "source": "Hacker News",
-   "date": "2026-12-04T16:33:53.000Z"
-  },
-  {
-   "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-   "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-04T16:16:53.000Z"
-  },
-  {
-   "title": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
-   "link": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-04T16:15:28.000Z"
-  },
-  {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T16:09:39.000Z"
-  },
-  {
-   "title": "Where Does the Fourier Transform Come From?",
-   "link": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
-   "source": "Hacker News",
-   "date": "2026-12-04T16:03:22.000Z"
-  },
-  {
-   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-   "link": "https://github.com/weavon/weavon",
-   "source": "Hacker News",
-   "date": "2026-12-04T16:03:19.000Z"
   },
   {
    "title": "Australia: Sydney marks Hanukkah with moving tribute to Bondi attack victims",
@@ -110,52 +146,16 @@
    "date": "2026-12-04T15:50:55.000Z"
   },
   {
-   "title": "Five killed in explosion at Russian nuclear centre, officials say",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T15:41:38.000Z"
-  },
-  {
    "title": "Trump says he does not want to 'lose' Nvidia CEO Jensen Huang",
    "link": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
    "source": "Euronews",
    "date": "2026-12-04T14:52:25.000Z"
   },
   {
-   "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-   "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-   "source": "Guardian World",
-   "date": "2026-12-04T14:14:50.000Z"
-  },
-  {
-   "title": "Footage shows man pulling unconscious biker off tracks seconds before train",
-   "link": "https://www.euronews.com/2026/12/04/footage-shows-man-pulling-unconscious-biker-off-tracks-seconds-before-train",
-   "source": "Euronews",
-   "date": "2026-12-04T14:03:09.000Z"
-  },
-  {
-   "title": "Doha Forum 2026 to debate world's crises as Iran war reshapes the Gulf and Middle East",
-   "link": "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
-   "source": "Euronews",
-   "date": "2026-12-04T12:55:14.000Z"
-  },
-  {
-   "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T12:00:42.000Z"
-  },
-  {
    "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
    "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
    "source": "Guardian World",
    "date": "2026-12-04T07:00:39.000Z"
-  },
-  {
-   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-   "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T04:38:48.000Z"
   },
   {
    "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",

@@ -1,23 +1,125 @@
 {
- "updated": "2026-12-06T17:09:59.697Z",
+ "updated": "2026-12-06T23:23:04.172Z",
  "items": [
   {
-   "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-   "link": "https://artie.com/careers",
+   "title": "UK: 13,000 Santas take to Liverpool's streets for annual Christmas run",
+   "link": "https://www.euronews.com/video/2026/12/06/uk-13000-santas-take-to-liverpools-streets-for-annual-christmas-run",
+   "source": "Euronews",
+   "date": "2026-12-06T22:49:31.000Z"
+  },
+  {
+   "title": "Qatar PM says Middle East security must come from within the region",
+   "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-06T22:19:56.000Z"
+  },
+  {
+   "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-06T22:07:48.000Z"
+  },
+  {
+   "title": "Netherlands: Hundreds march in The Hague in support of the ICC",
+   "link": "https://www.euronews.com/video/2026/12/06/netherlands-hundreds-march-in-the-hague-in-support-of-the-icc",
+   "source": "Euronews",
+   "date": "2026-12-06T21:51:56.000Z"
+  },
+  {
+   "title": "Show HN: German Enigma Machine Walkthrough",
+   "link": "https://raemond.com/enigma/",
    "source": "Hacker News",
-   "date": "2026-12-06T17:04:06.000Z"
+   "date": "2026-12-06T21:36:50.000Z"
+  },
+  {
+   "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+   "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+   "source": "Hacker News",
+   "date": "2026-12-06T21:36:40.000Z"
+  },
+  {
+   "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+   "link": "https://github.com/matu6968/open-mt7601u-fw",
+   "source": "Hacker News",
+   "date": "2026-12-06T21:33:36.000Z"
+  },
+  {
+   "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+   "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+   "source": "Hacker News",
+   "date": "2026-12-06T21:29:40.000Z"
+  },
+  {
+   "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+   "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+   "source": "Hacker News",
+   "date": "2026-12-06T21:26:22.000Z"
+  },
+  {
+   "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+   "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-06T21:19:03.000Z"
+  },
+  {
+   "title": "Five children killed as landslide buries family home in Ecuador",
+   "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-06T21:17:08.000Z"
+  },
+  {
+   "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-06T21:14:16.000Z"
+  },
+  {
+   "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+   "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-06T21:07:38.000Z"
+  },
+  {
+   "title": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
+   "link": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel",
+   "source": "Euronews",
+   "date": "2026-12-06T21:02:20.000Z"
+  },
+  {
+   "title": "Tornadoes tear through Texas and Arkansas, leaving homes destroyed",
+   "link": "https://www.euronews.com/2026/12/06/tornadoes-tear-through-texas-and-arkansas-leaving-homes-destroyed",
+   "source": "Euronews",
+   "date": "2026-12-06T21:00:56.000Z"
+  },
+  {
+   "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+   "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "source": "Hacker News",
+   "date": "2026-12-06T20:48:15.000Z"
+  },
+  {
+   "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+   "link": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+   "source": "Euronews",
+   "date": "2026-12-06T19:55:45.000Z"
+  },
+  {
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-06T18:02:44.000Z"
+  },
+  {
+   "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+   "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-06T17:18:09.000Z"
   },
   {
    "title": "Latest news bulletin | December 6th, 2026 – Evening",
    "link": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening",
    "source": "Euronews",
    "date": "2026-12-06T17:00:26.000Z"
-  },
-  {
-   "title": "US Senator Chuck Schumer announces his retirement in 2029",
-   "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-06T16:49:47.000Z"
   },
   {
    "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
@@ -32,112 +134,10 @@
    "date": "2026-12-06T16:45:33.000Z"
   },
   {
-   "title": "Commission says Manchester City officials misled inquiry into club finances",
-   "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-06T16:43:23.000Z"
-  },
-  {
-   "title": "Iran’s ski resort where you can hit the slopes before work",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-06T16:40:45.000Z"
-  },
-  {
-   "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-06T16:35:09.000Z"
-  },
-  {
-   "title": "One killed, 28 wounded in Somalia clashes",
-   "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-06T16:31:45.000Z"
-  },
-  {
-   "title": "Cracking the cryptogram in a Zürich law firm's window",
-   "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-   "source": "Hacker News",
-   "date": "2026-12-06T16:20:37.000Z"
-  },
-  {
-   "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
-   "link": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
-   "source": "Euronews",
-   "date": "2026-12-06T16:20:22.000Z"
-  },
-  {
-   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-06T16:08:49.000Z"
-  },
-  {
-   "title": "Jerusalem Daily: Eisenkot poised to announce government",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-06T16:06:46.000Z"
-  },
-  {
-   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-   "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "source": "Hacker News",
-   "date": "2026-12-06T16:04:41.000Z"
-  },
-  {
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-   "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "source": "Hacker News",
-   "date": "2026-12-06T14:46:23.000Z"
-  },
-  {
-   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-   "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-   "source": "Hacker News",
-   "date": "2026-12-06T14:28:54.000Z"
-  },
-  {
-   "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-   "link": "https://rootbar.app/",
-   "source": "Hacker News",
-   "date": "2026-12-06T14:23:59.000Z"
-  },
-  {
-   "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-   "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-06T14:08:35.000Z"
-  },
-  {
-   "title": "Moldova: Santa Claus parade marks opening of Chișinău Christmas market",
-   "link": "https://www.euronews.com/video/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market",
-   "source": "Euronews",
-   "date": "2026-12-06T13:31:53.000Z"
-  },
-  {
-   "title": "Qatar urges Europe to work together with the Gulf as one bloc during Doha Forum meetings",
-   "link": "https://www.euronews.com/2026/12/06/qatar-urges-europe-to-work-together-with-the-gulf-as-one-bloc-during-doha-forum-meetings",
-   "source": "Euronews",
-   "date": "2026-12-06T13:08:08.000Z"
-  },
-  {
-   "title": "Turkish Cypriots head to the polls in pivotal parliamentary and local elections",
-   "link": "https://www.euronews.com/2026/12/06/turkish-cypriots-head-to-the-polls-in-pivotal-parliamentary-and-local-elections",
-   "source": "Euronews",
-   "date": "2026-12-06T12:35:36.000Z"
-  },
-  {
    "title": "Hamas military chief killed in overnight Gaza strike",
    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-06T12:17:02.000Z"
-  },
-  {
-   "title": "Latest news bulletin | December 6th, 2026 – Midday",
-   "link": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday",
-   "source": "Euronews",
-   "date": "2026-12-06T11:00:15.000Z"
   },
   {
    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",

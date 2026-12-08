@@ -1,95 +1,143 @@
 {
- "updated": "2026-12-07T21:55:05.768Z",
+ "updated": "2026-12-08T07:43:09.706Z",
  "items": [
   {
-   "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-   "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-   "source": "Hacker News",
-   "date": "2026-12-07T21:20:41.000Z"
+   "title": "UK: Burnham and Zelensky play ping pong at Downing Street",
+   "link": "https://www.euronews.com/video/2026/12/08/uk-burnham-and-zelensky-play-ping-pong-at-downing-street",
+   "source": "Euronews",
+   "date": "2026-12-08T07:20:03.000Z"
   },
   {
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+   "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+   "source": "Hacker News",
+   "date": "2026-12-08T07:00:38.000Z"
+  },
+  {
+   "title": "Attacks on water systems are now a common feature of war",
+   "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-08T06:46:53.000Z"
+  },
+  {
+   "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+   "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-08T06:38:08.000Z"
+  },
+  {
+   "title": "Australian man arrested on suspicion of spying for China",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-08T06:37:18.000Z"
+  },
+  {
+   "title": "Failed UN leadership is failing UN staff",
+   "link": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-08T06:35:48.000Z"
+  },
+  {
+   "title": "Messi to consider football future ‘year by year’ after difficult period",
+   "link": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-08T06:23:15.000Z"
+  },
+  {
+   "title": "Trump demands ‘retribution’ over fatal subway attack",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-08T06:02:31.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 8th, 2026 – Morning",
+   "link": "https://www.euronews.com/video/2026/12/08/latest-news-bulletin-december-8th-2026-morning",
+   "source": "Euronews",
+   "date": "2026-12-08T06:00:32.000Z"
+  },
+  {
+   "title": "Two years after Assad, optimism gives way to realism in Syria",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-07T21:16:30.000Z"
+   "date": "2026-12-08T05:53:15.000Z"
   },
   {
-   "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-07T21:14:02.000Z"
+   "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+   "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+   "source": "Guardian World",
+   "date": "2026-12-08T05:00:51.000Z"
   },
   {
-   "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-   "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-07T21:11:38.000Z"
+   "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-08T05:00:20.000Z"
   },
   {
-   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-   "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "title": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington",
+   "link": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
+   "source": "Euronews",
+   "date": "2026-12-08T04:40:52.000Z"
+  },
+  {
+   "title": "North Koreans told to use app to donate for warships",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-08T04:19:33.000Z"
+  },
+  {
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-08T03:23:34.000Z"
+  },
+  {
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "link": "https://zhoujingyu.com/nedo/",
    "source": "Hacker News",
-   "date": "2026-12-07T21:06:26.000Z"
+   "date": "2026-12-08T02:03:23.000Z"
   },
   {
-   "title": "UK police probe packages sent to barracks, Ireland links suspected",
-   "link": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-07T20:57:40.000Z"
+   "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+   "link": "https://postbirdapp.com/",
+   "source": "Hacker News",
+   "date": "2026-12-08T01:55:52.000Z"
   },
   {
-   "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
-   "link": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-07T20:47:43.000Z"
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "source": "Hacker News",
+   "date": "2026-12-08T01:43:08.000Z"
+  },
+  {
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "link": "https://mrbruh.com/zoom/",
+   "source": "Hacker News",
+   "date": "2026-12-08T01:32:55.000Z"
+  },
+  {
+   "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-08T01:09:29.000Z"
+  },
+  {
+   "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+   "link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+   "source": "Hacker News",
+   "date": "2026-12-08T00:30:19.000Z"
+  },
+  {
+   "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
+   "link": "https://www.euronews.com/video/2026/12/07/vatican-lights-up-christmas-tree-and-unveils-nativity-scene-in-st-peters-square",
+   "source": "Euronews",
+   "date": "2026-12-07T22:26:10.000Z"
   },
   {
    "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
    "link": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
    "source": "Euronews",
    "date": "2026-12-07T20:39:01.000Z"
-  },
-  {
-   "title": "Trump administration diverts $300m TikTok settlement to DC projects",
-   "link": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-07T20:37:28.000Z"
-  },
-  {
-   "title": "Mexico raises minimum wage by 10.5 percent for 2027",
-   "link": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-07T20:28:30.000Z"
-  },
-  {
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-07T20:04:54.000Z"
-  },
-  {
-   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-   "link": "https://cohere.com/blog/transcribe-2",
-   "source": "Hacker News",
-   "date": "2026-12-07T19:49:54.000Z"
-  },
-  {
-   "title": "Disruption with GitHub Actions",
-   "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-   "source": "Hacker News",
-   "date": "2026-12-07T19:30:37.000Z"
-  },
-  {
-   "title": "Security Incident Follow-Up",
-   "link": "https://hex.pm/blog/security-incident-follow-up",
-   "source": "Hacker News",
-   "date": "2026-12-07T18:57:37.000Z"
-  },
-  {
-   "title": "Thank You HN: Six Years of Mathematics",
-   "link": "https://news.ycombinator.com/item?id=50798828",
-   "source": "Hacker News",
-   "date": "2026-12-07T18:46:09.000Z"
   },
   {
    "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
@@ -108,48 +156,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-07T17:08:23.000Z"
-  },
-  {
-   "title": "Latest news bulletin | December 7th, 2026 – Evening",
-   "link": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening",
-   "source": "Euronews",
-   "date": "2026-12-07T17:00:26.000Z"
-  },
-  {
-   "title": "UN increases its warnings over AI, including biological warfare threat",
-   "link": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
-   "source": "Euronews",
-   "date": "2026-12-07T16:26:45.000Z"
-  },
-  {
-   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-07T15:21:07.000Z"
-  },
-  {
-   "title": "Israelis react as Eisenkot forms new government to replace Netanyahu",
-   "link": "https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu",
-   "source": "Euronews",
-   "date": "2026-12-07T14:53:03.000Z"
-  },
-  {
-   "title": "Black Sea is now 'a theatre of military activity,' Bulgarian foreign minister tells Euronews",
-   "link": "https://www.euronews.com/2026/12/07/black-sea-is-now-a-theatre-of-military-activity-bulgarian-foreign-minister-tells-euronews",
-   "source": "Euronews",
-   "date": "2026-12-07T13:58:37.000Z"
-  },
-  {
-   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-   "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-07T13:43:25.000Z"
-  },
-  {
-   "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-   "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-07T13:10:26.000Z"
   },
   {
    "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
@@ -174,12 +180,6 @@
    "link": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
    "source": "Guardian World",
    "date": "2026-12-03T00:01:35.000Z"
-  },
-  {
-   "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-   "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-   "source": "Guardian World",
-   "date": "2026-12-02T16:56:00.000Z"
   }
  ]
 }

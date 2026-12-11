@@ -1,83 +1,167 @@
 {
- "updated": "2026-12-10T09:38:36.042Z",
+ "updated": "2026-12-11T03:28:25.614Z",
  "items": [
   {
-   "title": "Global temperatures exceed 2 degrees for first time on record",
-   "link": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
+   "title": "Netanyahu is out. So what’s next for Palestinians?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-10T09:25:15.000Z"
+   "date": "2026-12-11T02:45:56.000Z"
   },
   {
-   "title": "North Korea spends second day launching ballistic missiles",
-   "link": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
+   "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+   "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "source": "Hacker News",
+   "date": "2026-12-11T02:39:54.000Z"
+  },
+  {
+   "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+   "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-10T09:20:20.000Z"
+   "date": "2026-12-11T02:23:25.000Z"
   },
   {
-   "title": "Trump honours Israeli passenger who helped stop cockpit attack on Flydubai plane",
-   "link": "https://www.euronews.com/2026/12/10/trump-honours-israeli-passenger-who-helped-stop-cockpit-attack-on-flydubai-plane",
-   "source": "Euronews",
-   "date": "2026-12-10T08:50:00.000Z"
-  },
-  {
-   "title": "Gaza: Winter floods devastate camps as strawberry cultivation resumes",
-   "link": "https://www.euronews.com/video/2026/12/10/gaza-winter-floods-devastate-camps-as-strawberry-cultivation-resumes",
-   "source": "Euronews",
-   "date": "2026-12-10T08:35:39.000Z"
-  },
-  {
-   "title": "Women footballers want better tournament pay, conditions: FIFPRO",
-   "link": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
+   "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+   "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-10T08:22:24.000Z"
+   "date": "2026-12-11T02:04:58.000Z"
   },
   {
-   "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-   "link": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+   "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+   "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+   "source": "Hacker News",
+   "date": "2026-12-11T01:58:35.000Z"
+  },
+  {
+   "title": "US lawmakers blast Nvidia CEO after classified hearing",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-10T08:05:01.000Z"
+   "date": "2026-12-11T01:50:51.000Z"
   },
   {
-   "title": "Eisenkot’s minority government set for confidence vote",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+   "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+   "link": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-10T08:04:55.000Z"
+   "date": "2026-12-11T01:42:30.000Z"
   },
   {
-   "title": "Ukraine: Woman found dead under rubble of Chernihiv shopping centre",
-   "link": "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
-   "source": "Euronews",
-   "date": "2026-12-10T08:03:13.000Z"
+   "title": "Pretraining Data Can Play a Large Role in Misalignment",
+   "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "source": "Hacker News",
+   "date": "2026-12-11T01:42:06.000Z"
   },
   {
-   "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-   "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+   "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-11T01:34:40.000Z"
+  },
+  {
+   "title": "A Show HN with 2 points and no comments got 60 cold emails",
+   "link": "https://eskibars.github.io/eskibars/HN-50694644/",
+   "source": "Hacker News",
+   "date": "2026-12-11T01:00:30.000Z"
+  },
+  {
+   "title": "Artex: AI autonomous penetration testing system",
+   "link": "https://github.com/BaaRai/ARTEX",
+   "source": "Hacker News",
+   "date": "2026-12-11T00:31:36.000Z"
+  },
+  {
+   "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+   "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-10T07:27:46.000Z"
+   "date": "2026-12-11T00:12:22.000Z"
   },
   {
-   "title": "Storms claim more victims as they batter Gaza’s displaced population",
-   "link": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-10T07:25:54.000Z"
+   "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-11T00:11:25.000Z"
   },
   {
-   "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
-   "link": "https://lapcatsoftware.com/articles/2026/12/3.html",
+   "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+   "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-10T23:43:05.000Z"
+  },
+  {
+   "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+   "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
    "source": "Hacker News",
-   "date": "2026-12-10T06:51:04.000Z"
+   "date": "2026-12-10T23:32:35.000Z"
   },
   {
-   "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-   "link": "https://github.com/apple-aiml-research/ml-simplefold",
-   "source": "Hacker News",
-   "date": "2026-12-10T06:20:01.000Z"
+   "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-10T21:05:53.000Z"
   },
   {
-   "title": "Latest news bulletin | December 10th, 2026 – Morning",
-   "link": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-morning",
+   "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+   "source": "Guardian World",
+   "date": "2026-12-10T20:13:00.000Z"
+  },
+  {
+   "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+   "link": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
    "source": "Euronews",
-   "date": "2026-12-10T06:00:32.000Z"
+   "date": "2026-12-10T20:11:18.000Z"
+  },
+  {
+   "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-10T19:28:58.000Z"
+  },
+  {
+   "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-10T19:23:11.000Z"
+  },
+  {
+   "title": "Russian and Iranian wars are connected and 2027 may be even 'more dangerous,' Estonian FM tells Euronews",
+   "link": "https://www.euronews.com/2026/12/10/russian-and-iranian-wars-are-connected-and-2027-may-be-even-more-dangerous-estonian-fm-tel",
+   "source": "Euronews",
+   "date": "2026-12-10T17:58:39.000Z"
+  },
+  {
+   "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+   "source": "Guardian World",
+   "date": "2026-12-10T17:42:51.000Z"
+  },
+  {
+   "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+   "link": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+   "source": "Euronews",
+   "date": "2026-12-10T17:36:26.000Z"
+  },
+  {
+   "title": "Video shows crocodiles gang allegedly used to 'disappear' victims in Ecuador",
+   "link": "https://www.euronews.com/2026/12/10/video-shows-crocodiles-gang-allegedly-used-to-disappear-victims-in-ecuador",
+   "source": "Euronews",
+   "date": "2026-12-10T17:19:44.000Z"
+  },
+  {
+   "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+   "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+   "source": "Euronews",
+   "date": "2026-12-10T17:00:59.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 10th, 2026 – Evening",
+   "link": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening",
+   "source": "Euronews",
+   "date": "2026-12-10T17:00:26.000Z"
+  },
+  {
+   "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+   "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+   "source": "Guardian World",
+   "date": "2026-12-10T12:00:27.000Z"
   },
   {
    "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
@@ -96,90 +180,6 @@
    "link": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
    "source": "Guardian World",
    "date": "2026-12-10T06:00:19.000Z"
-  },
-  {
-   "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-   "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-10T05:49:20.000Z"
-  },
-  {
-   "title": "Show HN: Ultra-wideband pt. 1 – how it works",
-   "link": "https://awill.co/uwb-pt1",
-   "source": "Hacker News",
-   "date": "2026-12-10T05:26:16.000Z"
-  },
-  {
-   "title": "Run iOS 27 as an App on Android",
-   "link": "https://github.com/tiann/iDroid",
-   "source": "Hacker News",
-   "date": "2026-12-10T04:39:10.000Z"
-  },
-  {
-   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "source": "Hacker News",
-   "date": "2026-12-10T04:24:35.000Z"
-  },
-  {
-   "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
-   "link": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
-   "source": "Euronews",
-   "date": "2026-12-10T04:08:17.000Z"
-  },
-  {
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-10T03:59:52.000Z"
-  },
-  {
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-   "link": "https://github.com/facebookresearch/universal-brain",
-   "source": "Hacker News",
-   "date": "2026-12-10T02:39:35.000Z"
-  },
-  {
-   "title": "Why this super El Niño is raising new questions about our changing climate",
-   "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-10T00:27:23.000Z"
-  },
-  {
-   "title": "Colombia president says his helicopter targeted in drone attack",
-   "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-   "source": "Guardian World",
-   "date": "2026-12-09T23:29:12.000Z"
-  },
-  {
-   "title": "Chinese graduates are paying to secure office jobs - only to find it's not what they signed up for",
-   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-09T23:05:22.000Z"
-  },
-  {
-   "title": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
-   "link": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
-   "source": "Euronews",
-   "date": "2026-12-09T19:52:59.000Z"
-  },
-  {
-   "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-09T19:25:51.000Z"
-  },
-  {
-   "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-   "link": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-   "source": "Guardian World",
-   "date": "2026-12-09T16:00:02.000Z"
-  },
-  {
-   "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-   "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-   "source": "Guardian World",
-   "date": "2026-12-09T11:00:38.000Z"
   }
  ]
 }

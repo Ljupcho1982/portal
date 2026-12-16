@@ -1,53 +1,131 @@
 {
- "updated": "2026-12-16T01:12:14.028Z",
+ "updated": "2026-12-16T12:24:56.998Z",
  "items": [
   {
-   "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-   "link": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T00:55:37.000Z"
+   "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+   "link": "https://www.ycombinator.com/companies/truevault",
+   "source": "Hacker News",
+   "date": "2026-12-16T12:00:12.000Z"
   },
   {
-   "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
-   "link": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T00:32:03.000Z"
+   "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T11:36:02.000Z"
   },
   {
-   "title": "How is Sudan’s war testing regional alliances?",
-   "link": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T00:11:02.000Z"
-  },
-  {
-   "title": "Apartment evictions spark violent clashes in Berlin",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T00:02:33.000Z"
-  },
-  {
-   "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T00:00:00.000Z"
-  },
-  {
-   "title": "Protesters target British company with links to Israeli arms firm",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-15T23:38:09.000Z"
-  },
-  {
-   "title": "Spain: Giant handcrafted nativity scene celebrates 35 years of work",
-   "link": "https://www.euronews.com/video/2026/12/15/spain-giant-handcrafted-nativity-scene-celebrates-35-years-of-work",
+   "title": "Protests spread across Iranian universities over dormitory eviction orders",
+   "link": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders",
    "source": "Euronews",
-   "date": "2026-12-15T21:45:19.000Z"
+   "date": "2026-12-16T11:31:01.000Z"
   },
   {
-   "title": "US citizen sentenced to 7.5 years in prison in Russia drug smuggling case",
-   "link": "https://www.euronews.com/2026/12/15/us-citizen-sentenced-to-75-years-in-prison-in-russia-in-drug-smuggling-case",
+   "title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
+   "link": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned",
    "source": "Euronews",
-   "date": "2026-12-15T21:38:25.000Z"
+   "date": "2026-12-16T11:18:54.000Z"
+  },
+  {
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "source": "Hacker News",
+   "date": "2026-12-16T11:02:32.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 16th, 2026 – Midday",
+   "link": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-midday",
+   "source": "Euronews",
+   "date": "2026-12-16T11:00:15.000Z"
+  },
+  {
+   "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T10:55:22.000Z"
+  },
+  {
+   "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T10:50:06.000Z"
+  },
+  {
+   "title": "Pwned Rewind: Your Data Breach History in Review",
+   "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+   "source": "Hacker News",
+   "date": "2026-12-16T10:19:51.000Z"
+  },
+  {
+   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+   "link": "https://cloud-lab-lovis.vercel.app",
+   "source": "Hacker News",
+   "date": "2026-12-16T10:14:21.000Z"
+  },
+  {
+   "title": "Tribal protesters demanding land and jobs storm India state parliament",
+   "link": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T10:02:47.000Z"
+  },
+  {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T10:02:36.000Z"
+  },
+  {
+   "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+   "link": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T10:01:50.000Z"
+  },
+  {
+   "title": "Fiat EV for €9990",
+   "link": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+   "source": "Hacker News",
+   "date": "2026-12-16T09:57:20.000Z"
+  },
+  {
+   "title": "Iranian analysts say new protests are possible as living costs soar",
+   "link": "https://www.euronews.com/2026/12/16/iranian-analysts-say-new-protests-are-possible-as-living-costs-soar",
+   "source": "Euronews",
+   "date": "2026-12-16T09:51:06.000Z"
+  },
+  {
+   "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T09:48:44.000Z"
+  },
+  {
+   "title": "Japan’s yen continues slide, nearing low that triggered intervention",
+   "link": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T09:44:09.000Z"
+  },
+  {
+   "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
+   "link": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
+   "source": "Euronews",
+   "date": "2026-12-16T09:26:46.000Z"
+  },
+  {
+   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+   "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+   "source": "Hacker News",
+   "date": "2026-12-16T09:15:56.000Z"
+  },
+  {
+   "title": "Australia: Reindeer given beer in summer heat sparks animal welfare concerns",
+   "link": "https://www.euronews.com/video/2026/12/16/australia-reindeer-given-beer-in-summer-heat-sparks-animal-welfare-concerns",
+   "source": "Euronews",
+   "date": "2026-12-16T09:10:22.000Z"
+  },
+  {
+   "title": "G20 exposes rifts between Trump and allies on Russia",
+   "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T01:44:27.000Z"
   },
   {
    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -56,40 +134,10 @@
    "date": "2026-12-15T21:32:38.000Z"
   },
   {
-   "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
-   "link": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
-   "source": "Euronews",
-   "date": "2026-12-15T21:05:12.000Z"
-  },
-  {
-   "title": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
-   "link": "https://www.euronews.com/video/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
-   "source": "Euronews",
-   "date": "2026-12-15T21:05:06.000Z"
-  },
-  {
-   "title": "Putin decree prompts state to seize funds from deceased Russians' bank accounts",
-   "link": "https://www.euronews.com/2026/12/15/putin-decree-prompts-state-to-seize-funds-from-deceased-russians-bank-accounts",
-   "source": "Euronews",
-   "date": "2026-12-15T19:38:19.000Z"
-  },
-  {
    "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
    "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-15T19:32:53.000Z"
-  },
-  {
-   "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
-   "link": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
-   "source": "Euronews",
-   "date": "2026-12-15T18:57:08.000Z"
-  },
-  {
-   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T18:22:58.000Z"
   },
   {
    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
@@ -102,18 +150,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
    "source": "Guardian World",
    "date": "2026-12-15T17:31:49.000Z"
-  },
-  {
-   "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T17:02:38.000Z"
-  },
-  {
-   "title": "Israel and EU's top diplomats promise to repair strained relations",
-   "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T14:46:47.000Z"
   },
   {
    "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",

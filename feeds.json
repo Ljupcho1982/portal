@@ -1,41 +1,101 @@
 {
- "updated": "2026-12-16T21:44:39.805Z",
+ "updated": "2026-12-17T02:25:37.935Z",
  "items": [
+  {
+   "title": "Security Council fails to break deadlock over next UN secretary-general",
+   "link": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T01:48:50.000Z"
+  },
+  {
+   "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+   "link": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T01:24:52.000Z"
+  },
+  {
+   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+   "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+   "source": "Hacker News",
+   "date": "2026-12-17T01:12:08.000Z"
+  },
+  {
+   "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+   "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T01:02:48.000Z"
+  },
+  {
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-17T01:00:52.000Z"
+  },
+  {
+   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-17T00:59:09.000Z"
+  },
+  {
+   "title": "Israeli attack on UN troops raises questions over Syria mission",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T00:24:27.000Z"
+  },
+  {
+   "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+   "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T00:24:05.000Z"
+  },
+  {
+   "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T00:21:08.000Z"
+  },
+  {
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "link": "https://seclists.org/oss-sec/2026/q4/1214",
+   "source": "Hacker News",
+   "date": "2026-12-17T00:04:32.000Z"
+  },
+  {
+   "title": "CU scientists discover first new land mammal from the US in 8 decades",
+   "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+   "source": "Hacker News",
+   "date": "2026-12-16T23:45:36.000Z"
+  },
+  {
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "link": "https://news.ycombinator.com/item?id=50927980",
+   "source": "Hacker News",
+   "date": "2026-12-16T23:44:46.000Z"
+  },
+  {
+   "title": "I don't want your goddamn Claude output",
+   "link": "https://news.ycombinator.com/item?id=50927814",
+   "source": "Hacker News",
+   "date": "2026-12-16T23:28:40.000Z"
+  },
+  {
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "link": "https://wisdomtable.ai/",
+   "source": "Hacker News",
+   "date": "2026-12-16T23:02:25.000Z"
+  },
+  {
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T21:50:42.000Z"
+  },
   {
    "title": "UK: Banksy confirms new mural on the side of a shop in Wales",
    "link": "https://www.euronews.com/video/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales",
    "source": "Euronews",
    "date": "2026-12-16T21:31:15.000Z"
-  },
-  {
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-16T21:25:11.000Z"
-  },
-  {
-   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-   "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T21:04:10.000Z"
-  },
-  {
-   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-   "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T20:59:38.000Z"
-  },
-  {
-   "title": "OpenCode – Degraded Performance",
-   "link": "https://opencode.ai/status/",
-   "source": "Hacker News",
-   "date": "2026-12-16T20:58:30.000Z"
-  },
-  {
-   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-   "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T20:50:26.000Z"
   },
   {
    "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
@@ -44,61 +104,7 @@
    "date": "2026-12-16T20:48:09.000Z"
   },
   {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-16T20:46:34.000Z"
-  },
-  {
-   "title": "Alaska says no criminality in same-name US Senate race investigation",
-   "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T20:35:55.000Z"
-  },
-  {
-   "title": "Muse Ember 1.1",
-   "link": "https://dev.meta.ai/models/muse-ember",
-   "source": "Hacker News",
-   "date": "2026-12-16T20:31:53.000Z"
-  },
-  {
-   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T20:08:52.000Z"
-  },
-  {
-   "title": "Gemini Live 1 and Gemini Live Duplex 1",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "source": "Hacker News",
-   "date": "2026-12-16T20:07:25.000Z"
-  },
-  {
-   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-   "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T20:04:59.000Z"
-  },
-  {
-   "title": "Own Your Phone Initiative",
-   "link": "https://www.ownyourphone.org/",
-   "source": "Hacker News",
-   "date": "2026-12-16T19:58:25.000Z"
-  },
-  {
-   "title": "Xorg-Server 26.1.0",
-   "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-   "source": "Hacker News",
-   "date": "2026-12-16T19:55:58.000Z"
-  },
-  {
-   "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-   "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-   "source": "Hacker News",
-   "date": "2026-12-16T19:34:37.000Z"
-  },
-  {
-   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-16T19:26:16.000Z"
@@ -114,12 +120,6 @@
    "link": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
    "source": "Euronews",
    "date": "2026-12-16T18:54:54.000Z"
-  },
-  {
-   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-16T17:45:34.000Z"
   },
   {
    "title": "Latest news bulletin | December 16th, 2026 – Evening",

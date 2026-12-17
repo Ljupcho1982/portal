@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-17T16:35:34.605Z",
+ "updated": "2026-12-17T21:14:22.209Z",
  "items": [
+  {
+   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+   "link": "https://www.workatastartup.com/jobs/131519",
+   "source": "Hacker News",
+   "date": "2026-12-17T21:00:10.000Z"
+  },
+  {
+   "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "source": "Hacker News",
+   "date": "2026-12-17T20:44:55.000Z"
+  },
+  {
+   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+   "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T20:44:18.000Z"
+  },
+  {
+   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T20:39:15.000Z"
+  },
+  {
+   "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+   "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T20:27:04.000Z"
+  },
+  {
+   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+   "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T20:26:51.000Z"
+  },
+  {
+   "title": "India and the EU sign landmark free trade agreement",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T20:26:51.000Z"
+  },
+  {
+   "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T20:22:32.000Z"
+  },
+  {
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-17T19:29:17.000Z"
+  },
+  {
+   "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+   "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+   "source": "Guardian World",
+   "date": "2026-12-17T19:21:42.000Z"
+  },
+  {
+   "title": "Mojo v1.3.0",
+   "link": "https://mojolang.org/releases/v1.3.0/",
+   "source": "Hacker News",
+   "date": "2026-12-17T19:02:31.000Z"
+  },
+  {
+   "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
+   "link": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+   "source": "Euronews",
+   "date": "2026-12-17T18:46:39.000Z"
+  },
+  {
+   "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
+   "link": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
+   "source": "Euronews",
+   "date": "2026-12-17T18:35:37.000Z"
+  },
+  {
+   "title": "Mistral 5 Nano and Flash",
+   "link": "https://mistral.ai/news/mistral-5/",
+   "source": "Hacker News",
+   "date": "2026-12-17T18:33:57.000Z"
+  },
+  {
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "source": "Hacker News",
+   "date": "2026-12-17T17:43:42.000Z"
+  },
+  {
+   "title": "Go 1.28 Release Candidate is released",
+   "link": "https://go.dev/doc/go1.28",
+   "source": "Hacker News",
+   "date": "2026-12-17T17:08:18.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 17th, 2026 – Evening",
+   "link": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-evening",
+   "source": "Euronews",
+   "date": "2026-12-17T17:00:26.000Z"
+  },
+  {
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-17T16:38:34.000Z"
+  },
   {
    "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
    "link": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
@@ -20,24 +128,6 @@
    "date": "2026-12-17T16:22:15.000Z"
   },
   {
-   "title": "Former Kosovo prime minister slaps lawmaker in parliament",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T16:16:57.000Z"
-  },
-  {
-   "title": "EU's Gulf envoy foresees 'a new era' for strategic EU-Gulf alliance",
-   "link": "https://www.euronews.com/2026/12/17/eus-gulf-envoy-foresees-a-new-era-for-strategic-eu-gulf-alliance",
-   "source": "Euronews",
-   "date": "2026-12-17T16:02:03.000Z"
-  },
-  {
-   "title": "Europe must break reliance on US and China, Rory Stewart warns",
-   "link": "https://www.euronews.com/2026/12/17/europe-must-break-reliance-on-us-and-china-rory-stewart-warns",
-   "source": "Euronews",
-   "date": "2026-12-17T15:58:10.000Z"
-  },
-  {
    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -50,64 +140,10 @@
    "date": "2026-12-17T15:54:00.000Z"
   },
   {
-   "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T15:43:36.000Z"
-  },
-  {
-   "title": "India coal mine explosion kills at least 33 as rescuers hunt for missing workers",
-   "link": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers",
-   "source": "Euronews",
-   "date": "2026-12-17T15:43:34.000Z"
-  },
-  {
-   "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-   "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T15:30:49.000Z"
-  },
-  {
-   "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T14:57:21.000Z"
-  },
-  {
    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-17T14:55:05.000Z"
-  },
-  {
-   "title": "US Air Force officer first to be discharged for opposing Iran war",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T14:47:50.000Z"
-  },
-  {
-   "title": "Kataib Hezbollah fighters leave central Iraq after order",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T14:31:47.000Z"
-  },
-  {
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-17T14:03:48.000Z"
-  },
-  {
-   "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-   "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-17T13:52:29.000Z"
-  },
-  {
-   "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
-   "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-   "source": "Guardian World",
-   "date": "2026-12-17T13:24:54.000Z"
   },
   {
    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",

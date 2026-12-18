@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-17T21:14:22.209Z",
+ "updated": "2026-12-18T00:39:44.385Z",
  "items": [
+  {
+   "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+   "link": "https://github.com/12123124/0prompt",
+   "source": "Hacker News",
+   "date": "2026-12-18T00:26:19.000Z"
+  },
+  {
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-18T00:00:00.000Z"
+  },
+  {
+   "title": "New climate fund approves first tranche of $84m for five countries",
+   "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T23:59:52.000Z"
+  },
+  {
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-17T23:57:19.000Z"
+  },
+  {
+   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+   "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T23:28:08.000Z"
+  },
+  {
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-17T23:22:33.000Z"
+  },
+  {
+   "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+   "link": "https://github.com/FedNazar/KittenRed",
+   "source": "Hacker News",
+   "date": "2026-12-17T22:46:15.000Z"
+  },
+  {
+   "title": "Pangram Bounty Claimed",
+   "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+   "source": "Hacker News",
+   "date": "2026-12-17T22:46:08.000Z"
+  },
+  {
+   "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T22:40:03.000Z"
+  },
+  {
+   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T22:31:11.000Z"
+  },
+  {
+   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+   "link": "https://lukstei.com/dsh-plugins/",
+   "source": "Hacker News",
+   "date": "2026-12-17T22:30:17.000Z"
+  },
+  {
+   "title": "Trump blasts Congress for overriding his Epstein files bill",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-17T22:16:29.000Z"
+  },
+  {
+   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-17T22:13:02.000Z"
+  },
+  {
+   "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+   "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+   "source": "Guardian World",
+   "date": "2026-12-17T21:58:47.000Z"
+  },
+  {
+   "title": "US population grows at slowest rate on record as immigration numbers turn negative",
+   "link": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
+   "source": "Euronews",
+   "date": "2026-12-17T21:18:53.000Z"
+  },
   {
    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
    "link": "https://www.workatastartup.com/jobs/131519",
@@ -8,64 +98,16 @@
    "date": "2026-12-17T21:00:10.000Z"
   },
   {
-   "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
    "source": "Hacker News",
    "date": "2026-12-17T20:44:55.000Z"
-  },
-  {
-   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-   "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T20:44:18.000Z"
-  },
-  {
-   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T20:39:15.000Z"
-  },
-  {
-   "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-   "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T20:27:04.000Z"
-  },
-  {
-   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-   "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T20:26:51.000Z"
-  },
-  {
-   "title": "India and the EU sign landmark free trade agreement",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T20:26:51.000Z"
-  },
-  {
-   "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-17T20:22:32.000Z"
-  },
-  {
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-17T19:29:17.000Z"
   },
   {
    "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
    "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
    "source": "Guardian World",
    "date": "2026-12-17T19:21:42.000Z"
-  },
-  {
-   "title": "Mojo v1.3.0",
-   "link": "https://mojolang.org/releases/v1.3.0/",
-   "source": "Hacker News",
-   "date": "2026-12-17T19:02:31.000Z"
   },
   {
    "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
@@ -78,24 +120,6 @@
    "link": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
    "source": "Euronews",
    "date": "2026-12-17T18:35:37.000Z"
-  },
-  {
-   "title": "Mistral 5 Nano and Flash",
-   "link": "https://mistral.ai/news/mistral-5/",
-   "source": "Hacker News",
-   "date": "2026-12-17T18:33:57.000Z"
-  },
-  {
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "source": "Hacker News",
-   "date": "2026-12-17T17:43:42.000Z"
-  },
-  {
-   "title": "Go 1.28 Release Candidate is released",
-   "link": "https://go.dev/doc/go1.28",
-   "source": "Hacker News",
-   "date": "2026-12-17T17:08:18.000Z"
   },
   {
    "title": "Latest news bulletin | December 17th, 2026 – Evening",
@@ -122,28 +146,10 @@
    "date": "2026-12-17T16:27:39.000Z"
   },
   {
-   "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
-   "link": "https://www.euronews.com/video/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts",
-   "source": "Euronews",
-   "date": "2026-12-17T16:22:15.000Z"
-  },
-  {
    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-17T15:55:52.000Z"
-  },
-  {
-   "title": "Sicily to offer €500 a month to stop young people leaving",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-17T15:54:00.000Z"
-  },
-  {
-   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-17T14:55:05.000Z"
   },
   {
    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
@@ -174,12 +180,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
    "source": "Guardian World",
    "date": "2026-12-14T22:54:23.000Z"
-  },
-  {
-   "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-   "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-   "source": "Guardian World",
-   "date": "2026-12-14T13:33:39.000Z"
   }
  ]
 }

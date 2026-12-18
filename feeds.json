@@ -1,71 +1,119 @@
 {
- "updated": "2026-12-18T18:54:59.604Z",
+ "updated": "2026-12-18T22:48:05.413Z",
  "items": [
   {
-   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-   "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-18T22:41:40.000Z"
+  },
+  {
+   "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+   "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-18T18:23:18.000Z"
+   "date": "2026-12-18T22:21:51.000Z"
+  },
+  {
+   "title": "US government to extend Trump tariff refunds to small importers",
+   "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-18T22:14:40.000Z"
+  },
+  {
+   "title": "China launches new remote sensing satellite",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-18T22:02:14.000Z"
+  },
+  {
+   "title": "Immich v4.0 Release",
+   "link": "https://immich.app/blog/v4.0.0-release",
+   "source": "Hacker News",
+   "date": "2026-12-18T21:51:46.000Z"
+  },
+  {
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "link": "https://portwatch-vi.xyz/",
+   "source": "Hacker News",
+   "date": "2026-12-18T21:47:17.000Z"
   },
   {
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-18T18:22:59.000Z"
+   "date": "2026-12-18T21:45:15.000Z"
   },
   {
-   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+   "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-18T21:38:49.000Z"
+  },
+  {
+   "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-18T21:34:12.000Z"
+  },
+  {
+   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-18T21:29:35.000Z"
+  },
+  {
+   "title": "Muse Glimmer 30B",
+   "link": "https://dev.meta.ai/models/muse-glimmer",
    "source": "Hacker News",
-   "date": "2026-12-18T18:20:59.000Z"
+   "date": "2026-12-18T21:24:54.000Z"
   },
   {
-   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-   "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "title": "Muse Glimmer 1.5",
+   "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
    "source": "Hacker News",
-   "date": "2026-12-18T18:16:57.000Z"
+   "date": "2026-12-18T21:21:31.000Z"
   },
   {
-   "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-18T18:08:12.000Z"
+   "date": "2026-12-18T21:18:24.000Z"
   },
   {
-   "title": "Anna's Archive Torrent Swarm Triage",
-   "link": "https://project-elyx.github.io/ATor/",
+   "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+   "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
    "source": "Hacker News",
-   "date": "2026-12-18T18:06:01.000Z"
+   "date": "2026-12-18T20:56:56.000Z"
   },
   {
-   "title": "US farm bill passes Senate, heads to Trump for signature",
-   "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-18T17:58:07.000Z"
+   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+   "link": "https://subjective.work/blog/piskuit/en.html",
+   "source": "Hacker News",
+   "date": "2026-12-18T20:51:03.000Z"
   },
   {
-   "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-18T17:38:45.000Z"
-  },
-  {
-   "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-   "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+   "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+   "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
    "source": "Guardian World",
-   "date": "2026-12-18T17:18:16.000Z"
+   "date": "2026-12-18T20:48:02.000Z"
   },
   {
-   "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
-   "link": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
-   "source": "Hacker News",
-   "date": "2026-12-18T17:14:45.000Z"
+   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-18T20:23:54.000Z"
   },
   {
-   "title": "Belgian forgery investigators seize thousands of artworks",
-   "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-18T17:04:16.000Z"
+   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+   "source": "Guardian World",
+   "date": "2026-12-18T20:06:26.000Z"
+  },
+  {
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-18T19:55:02.000Z"
   },
   {
    "title": "Denmark in talks with Afghanistan over forced returns, says immigration ministry",
@@ -78,42 +126,6 @@
    "link": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-evening",
    "source": "Euronews",
    "date": "2026-12-18T17:00:26.000Z"
-  },
-  {
-   "title": "Shootout in Glenville: Uncovered",
-   "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-18T17:00:00.000Z"
-  },
-  {
-   "title": "Ask HN: What is the point of LICENCE in AI age?",
-   "link": "https://news.ycombinator.com/item?id=50954030",
-   "source": "Hacker News",
-   "date": "2026-12-18T16:59:32.000Z"
-  },
-  {
-   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-18T16:35:11.000Z"
-  },
-  {
-   "title": "Gemini Helium",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "source": "Hacker News",
-   "date": "2026-12-18T16:33:12.000Z"
-  },
-  {
-   "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-   "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-18T16:24:32.000Z"
-  },
-  {
-   "title": "German states back commission to assess possible ban on far-right AfD",
-   "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-18T15:51:58.000Z"
   },
   {
    "title": "Russian strike destroys historic Cossack church in Ukraine's Zaporizhzhia",
@@ -146,12 +158,6 @@
    "date": "2026-12-18T12:49:23.000Z"
   },
   {
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-18T08:22:27.000Z"
-  },
-  {
    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
    "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
    "source": "Guardian World",
@@ -174,12 +180,6 @@
    "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
    "source": "Guardian World",
    "date": "2026-12-15T05:00:12.000Z"
-  },
-  {
-   "title": "Morocco appoints first ambassador to Israel to deepen ties",
-   "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-   "source": "Guardian World",
-   "date": "2026-12-14T22:54:23.000Z"
   }
  ]
 }

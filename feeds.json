@@ -1,53 +1,71 @@
 {
- "updated": "2026-12-19T22:09:39.134Z",
+ "updated": "2026-12-20T00:58:21.351Z",
  "items": [
   {
-   "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+   "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-19T22:00:39.000Z"
+   "date": "2026-12-20T00:05:33.000Z"
   },
   {
-   "title": "Police fire tear gas as anti-government protests sweep France",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+   "title": "Anti-govt protests erupt in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-19T21:53:46.000Z"
+   "date": "2026-12-20T00:04:24.000Z"
   },
   {
-   "title": "Three survivors rescued after US boat strike in Pacific",
-   "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-19T21:10:29.000Z"
+   "date": "2026-12-20T00:00:26.000Z"
   },
   {
-   "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-   "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+   "title": "Why has Nigeria’s national power grid crashed again?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-19T20:56:48.000Z"
+   "date": "2026-12-19T23:48:26.000Z"
   },
   {
-   "title": "Israel imposes sweeping movement restrictions across West Bank",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+   "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-19T20:52:16.000Z"
+   "date": "2026-12-19T23:46:30.000Z"
   },
   {
-   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-   "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+   "title": "Iran claims the US is arming dissidents. Is it true?",
+   "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-19T20:24:59.000Z"
+   "date": "2026-12-19T23:44:32.000Z"
+  },
+  {
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "link": "https://mrbruh.com/zoom/#exploitation",
+   "source": "Hacker News",
+   "date": "2026-12-19T23:40:53.000Z"
+  },
+  {
+   "title": "Don't pay Claude API rates",
+   "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "source": "Hacker News",
+   "date": "2026-12-19T22:47:07.000Z"
+  },
+  {
+   "title": "SSHush – a policy-aware SSH agent",
+   "link": "https://sshu.sh/",
+   "source": "Hacker News",
+   "date": "2026-12-19T22:27:57.000Z"
+  },
+  {
+   "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+   "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+   "source": "Hacker News",
+   "date": "2026-12-19T20:49:45.000Z"
   },
   {
    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
    "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
    "source": "Hacker News",
    "date": "2026-12-19T20:02:01.000Z"
-  },
-  {
-   "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-   "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-   "source": "Hacker News",
-   "date": "2026-12-19T19:26:41.000Z"
   },
   {
    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
@@ -72,24 +90,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
    "source": "Guardian World",
    "date": "2026-12-19T18:33:08.000Z"
-  },
-  {
-   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-   "link": "https://news.ycombinator.com/item?id=50968353",
-   "source": "Hacker News",
-   "date": "2026-12-19T18:29:30.000Z"
-  },
-  {
-   "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-   "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-   "source": "Hacker News",
-   "date": "2026-12-19T18:23:30.000Z"
-  },
-  {
-   "title": "Brilliant computer chip Diné weaving",
-   "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-   "source": "Hacker News",
-   "date": "2026-12-19T17:58:06.000Z"
   },
   {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",

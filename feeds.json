@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-20T18:23:01.811Z",
+ "updated": "2026-12-20T22:24:14.562Z",
  "items": [
+  {
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-20T22:19:15.000Z"
+  },
+  {
+   "title": "SpaceX postpones Starship launch after leak derails latest test flight",
+   "link": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+   "source": "Euronews",
+   "date": "2026-12-20T22:06:26.000Z"
+  },
+  {
+   "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+   "link": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+   "source": "Euronews",
+   "date": "2026-12-20T21:44:04.000Z"
+  },
+  {
+   "title": "What will the end of the UN mission in Lebanon mean?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-20T21:16:55.000Z"
+  },
+  {
+   "title": "An Unneccessary Number of Alphas",
+   "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+   "source": "Hacker News",
+   "date": "2026-12-20T21:04:16.000Z"
+  },
+  {
+   "title": "Iskierka – programming language for synthetic data generation",
+   "link": "https://github.com/wojfil/iskierka",
+   "source": "Hacker News",
+   "date": "2026-12-20T20:53:11.000Z"
+  },
+  {
+   "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-20T20:47:08.000Z"
+  },
+  {
+   "title": "Local New York governments sue Trump over Lake Ontario name change",
+   "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-20T20:40:02.000Z"
+  },
+  {
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-20T20:19:08.000Z"
+  },
+  {
+   "title": "My Thoughts on the Rust Rewrite of Postgres",
+   "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
+   "source": "Hacker News",
+   "date": "2026-12-20T20:12:35.000Z"
+  },
+  {
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-20T20:01:23.000Z"
+  },
+  {
+   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "source": "Hacker News",
+   "date": "2026-12-20T19:52:05.000Z"
+  },
+  {
+   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-20T19:32:57.000Z"
+  },
+  {
+   "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+   "link": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+   "source": "Euronews",
+   "date": "2026-12-20T19:08:41.000Z"
+  },
+  {
+   "title": "3FS: High Performance Distributed Filesystem",
+   "link": "https://github.com/deepseek-ai/3fs",
+   "source": "Hacker News",
+   "date": "2026-12-20T18:22:56.000Z"
+  },
+  {
+   "title": "A 17 year old macOS bug",
+   "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "source": "Hacker News",
+   "date": "2026-12-20T18:11:16.000Z"
+  },
   {
    "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
    "link": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
@@ -14,100 +110,16 @@
    "date": "2026-12-20T17:57:08.000Z"
   },
   {
-   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-   "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T17:55:17.000Z"
-  },
-  {
-   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T17:46:07.000Z"
-  },
-  {
-   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T17:39:17.000Z"
-  },
-  {
-   "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-   "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-   "source": "Hacker News",
-   "date": "2026-12-20T17:35:58.000Z"
-  },
-  {
-   "title": "Moral Deskilling: How AI Weakens the People Who Decide",
-   "link": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide",
-   "source": "Hacker News",
-   "date": "2026-12-20T17:13:32.000Z"
-  },
-  {
    "title": "Latest news bulletin | December 20th, 2026 – Evening",
    "link": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening",
    "source": "Euronews",
    "date": "2026-12-20T17:00:26.000Z"
   },
   {
-   "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-   "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-   "source": "Hacker News",
-   "date": "2026-12-20T16:57:50.000Z"
-  },
-  {
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T16:46:28.000Z"
-  },
-  {
    "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
    "link": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
    "source": "Euronews",
    "date": "2026-12-20T16:42:17.000Z"
-  },
-  {
-   "title": "It's already too late",
-   "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "source": "Hacker News",
-   "date": "2026-12-20T16:41:00.000Z"
-  },
-  {
-   "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T16:39:47.000Z"
-  },
-  {
-   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-   "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T16:17:54.000Z"
-  },
-  {
-   "title": "Japan's $410bn defence overhaul wins US and European support as China and Russia object",
-   "link": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object",
-   "source": "Euronews",
-   "date": "2026-12-20T16:01:23.000Z"
-  },
-  {
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-20T15:50:30.000Z"
-  },
-  {
-   "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-   "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-   "source": "Hacker News",
-   "date": "2026-12-20T15:23:44.000Z"
-  },
-  {
-   "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-   "link": "https://github.com/hitxueliang/cancel-without-pain",
-   "source": "Hacker News",
-   "date": "2026-12-20T14:40:15.000Z"
   },
   {
    "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
@@ -122,12 +134,6 @@
    "date": "2026-12-20T13:11:23.000Z"
   },
   {
-   "title": "Jordan executes nine people convicted of terrorism offences",
-   "link": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
-   "source": "Euronews",
-   "date": "2026-12-20T11:48:45.000Z"
-  },
-  {
    "title": "Jordan executes three men over deadly church shooting",
    "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -138,12 +144,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-20T11:14:22.000Z"
-  },
-  {
-   "title": "Latest news bulletin | December 20th, 2026 – Midday",
-   "link": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday",
-   "source": "Euronews",
-   "date": "2026-12-20T11:00:15.000Z"
   },
   {
    "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",

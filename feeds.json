@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-20T22:24:14.562Z",
+ "updated": "2026-12-21T02:05:53.987Z",
  "items": [
+  {
+   "title": "US Senate passes chip export controls amid Nvidia scandal",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T01:46:28.000Z"
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source": "Hacker News",
+   "date": "2026-12-21T01:30:52.000Z"
+  },
+  {
+   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T01:19:57.000Z"
+  },
+  {
+   "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T00:51:23.000Z"
+  },
+  {
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "source": "Hacker News",
+   "date": "2026-12-21T00:50:08.000Z"
+  },
+  {
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source": "Hacker News",
+   "date": "2026-12-21T00:41:17.000Z"
+  },
+  {
+   "title": "Cyberattack targets Libya’s government websites, disrupts services",
+   "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T00:37:47.000Z"
+  },
+  {
+   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "link": "https://news.ycombinator.com/item?id=50983558",
+   "source": "Hacker News",
+   "date": "2026-12-21T00:30:04.000Z"
+  },
+  {
+   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+   "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+   "source": "Hacker News",
+   "date": "2026-12-21T00:22:16.000Z"
+  },
+  {
+   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+   "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T00:10:26.000Z"
+  },
+  {
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T00:00:00.000Z"
+  },
+  {
+   "title": "Goodbye, Anthropic",
+   "link": "https://verne.sh/goodbye-anthropic/",
+   "source": "Hacker News",
+   "date": "2026-12-20T23:50:36.000Z"
+  },
+  {
+   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+   "source": "Guardian World",
+   "date": "2026-12-20T23:07:02.000Z"
+  },
   {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -20,82 +98,10 @@
    "date": "2026-12-20T21:44:04.000Z"
   },
   {
-   "title": "What will the end of the UN mission in Lebanon mean?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T21:16:55.000Z"
-  },
-  {
-   "title": "An Unneccessary Number of Alphas",
-   "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-   "source": "Hacker News",
-   "date": "2026-12-20T21:04:16.000Z"
-  },
-  {
-   "title": "Iskierka – programming language for synthetic data generation",
-   "link": "https://github.com/wojfil/iskierka",
-   "source": "Hacker News",
-   "date": "2026-12-20T20:53:11.000Z"
-  },
-  {
-   "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T20:47:08.000Z"
-  },
-  {
-   "title": "Local New York governments sue Trump over Lake Ontario name change",
-   "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T20:40:02.000Z"
-  },
-  {
-   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T20:19:08.000Z"
-  },
-  {
-   "title": "My Thoughts on the Rust Rewrite of Postgres",
-   "link": "https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres",
-   "source": "Hacker News",
-   "date": "2026-12-20T20:12:35.000Z"
-  },
-  {
-   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-   "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T20:01:23.000Z"
-  },
-  {
-   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-   "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "source": "Hacker News",
-   "date": "2026-12-20T19:52:05.000Z"
-  },
-  {
-   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-20T19:32:57.000Z"
-  },
-  {
    "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
    "link": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
    "source": "Euronews",
    "date": "2026-12-20T19:08:41.000Z"
-  },
-  {
-   "title": "3FS: High Performance Distributed Filesystem",
-   "link": "https://github.com/deepseek-ai/3fs",
-   "source": "Hacker News",
-   "date": "2026-12-20T18:22:56.000Z"
-  },
-  {
-   "title": "A 17 year old macOS bug",
-   "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-   "source": "Hacker News",
-   "date": "2026-12-20T18:11:16.000Z"
   },
   {
    "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
@@ -120,12 +126,6 @@
    "link": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
    "source": "Euronews",
    "date": "2026-12-20T16:42:17.000Z"
-  },
-  {
-   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "source": "Guardian World",
-   "date": "2026-12-20T14:09:17.000Z"
   },
   {
    "title": "Maldives says it has documents showing historic claim to Chagos Islands",

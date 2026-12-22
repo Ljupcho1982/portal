@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-21T18:58:10.814Z",
+ "updated": "2026-12-22T01:26:06.851Z",
  "items": [
+  {
+   "title": "Poland detains four suspected of Russia-linked arson plots",
+   "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-22T01:12:23.000Z"
+  },
+  {
+   "title": "Sirens sound as Kuwait comes under Iranian attack",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-22T00:20:07.000Z"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "Hacker News",
+   "date": "2026-12-22T00:09:39.000Z"
+  },
+  {
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+   "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T23:43:42.000Z"
+  },
+  {
+   "title": "Apple Container",
+   "link": "https://github.com/apple/container",
+   "source": "Hacker News",
+   "date": "2026-12-21T23:42:42.000Z"
+  },
+  {
+   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+   "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T23:42:12.000Z"
+  },
+  {
+   "title": "Iraq condemns drone strike amid suspicion of assassination",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-21T23:38:01.000Z"
+  },
+  {
+   "title": "Opus 5.6 can't write a tokenizer",
+   "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "source": "Hacker News",
+   "date": "2026-12-21T23:34:20.000Z"
+  },
+  {
+   "title": "An Update from the GameMaker Team",
+   "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
+   "source": "Hacker News",
+   "date": "2026-12-21T23:26:51.000Z"
+  },
+  {
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "link": "https://iacr.org/policy/ai_statement.html",
+   "source": "Hacker News",
+   "date": "2026-12-21T22:56:11.000Z"
+  },
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T22:52:24.000Z"
+  },
+  {
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T22:44:35.000Z"
+  },
+  {
+   "title": "The unreasonable effectiveness of affine transformations",
+   "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+   "source": "Hacker News",
+   "date": "2026-12-21T22:14:26.000Z"
+  },
+  {
+   "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+   "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+   "source": "Euronews",
+   "date": "2026-12-21T22:07:30.000Z"
+  },
+  {
+   "title": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+   "link": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+   "source": "Euronews",
+   "date": "2026-12-21T20:55:49.000Z"
+  },
+  {
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T18:58:37.000Z"
+  },
   {
    "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
    "link": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
@@ -8,22 +110,10 @@
    "date": "2026-12-21T18:47:22.000Z"
   },
   {
-   "title": "Will Benjamin Netanyahu be able to make a comeback?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-21T18:41:17.000Z"
-  },
-  {
-   "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-   "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-21T18:26:21.000Z"
-  },
-  {
-   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-   "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-   "source": "Hacker News",
-   "date": "2026-12-21T18:04:34.000Z"
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T18:35:49.000Z"
   },
   {
    "title": "The end of days: Carthage Film Festival closes with wins for Syria's 'Yunan' and Algeria's 'Al-Arabi'",
@@ -32,58 +122,16 @@
    "date": "2026-12-21T18:03:27.000Z"
   },
   {
-   "title": "Google Antigravity on Android and iOS",
-   "link": "https://antigravity.google/blog/antigravity-mobile/",
-   "source": "Hacker News",
-   "date": "2026-12-21T17:48:14.000Z"
-  },
-  {
-   "title": "Sudan gold mine collapse kills at least 30 people",
-   "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-21T17:32:06.000Z"
-  },
-  {
-   "title": "Ask HN: So, where is all the improvement?",
-   "link": "https://news.ycombinator.com/item?id=50993690",
-   "source": "Hacker News",
-   "date": "2026-12-21T17:27:26.000Z"
-  },
-  {
-   "title": "Russia accused of involvement in deadly Serbia factory blasts",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-21T17:08:05.000Z"
-  },
-  {
-   "title": "Pi Roam",
-   "link": "https://pi.dev/roam",
-   "source": "Hacker News",
-   "date": "2026-12-21T17:05:56.000Z"
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T17:59:27.000Z"
   },
   {
    "title": "Latest news bulletin | December 21st, 2026 – Evening",
    "link": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-evening",
    "source": "Euronews",
    "date": "2026-12-21T17:00:26.000Z"
-  },
-  {
-   "title": "Rory Stewart: The United States may no longer be on our side",
-   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-21T17:00:00.000Z"
-  },
-  {
-   "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-21T16:51:09.000Z"
-  },
-  {
-   "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-   "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-   "source": "Hacker News",
-   "date": "2026-12-21T16:49:21.000Z"
   },
   {
    "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
@@ -104,58 +152,10 @@
    "date": "2026-12-21T16:17:20.000Z"
   },
   {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-21T15:54:41.000Z"
-  },
-  {
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-   "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "source": "Hacker News",
-   "date": "2026-12-21T15:50:02.000Z"
-  },
-  {
-   "title": "French foreign minister briefly enters Gaza to help deliver aid",
-   "link": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid",
-   "source": "Euronews",
-   "date": "2026-12-21T15:14:16.000Z"
-  },
-  {
-   "title": "Judge overturns Memphis man's murder conviction after nearly two decades",
-   "link": "https://www.euronews.com/2026/12/21/judge-overturns-memphis-mans-murder-conviction-after-nearly-two-decades",
-   "source": "Euronews",
-   "date": "2026-12-21T15:10:37.000Z"
-  },
-  {
-   "title": "Four Seasons singer Frankie Valli dies aged 92",
-   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-21T13:26:08.000Z"
-  },
-  {
-   "title": "European investigators to help Serbia establish cause of deadly explosion",
-   "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-21T13:08:30.000Z"
-  },
-  {
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-21T09:41:29.000Z"
-  },
-  {
    "title": "Storm Diane batters Spain with 20-metre waves",
    "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
    "source": "Guardian World",
    "date": "2026-12-21T09:28:17.000Z"
-  },
-  {
-   "title": "Many at Stanford want to know why a student charged with rape returned to class",
-   "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-21T02:48:47.000Z"
   },
   {
    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",

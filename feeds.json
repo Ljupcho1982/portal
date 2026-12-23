@@ -1,65 +1,149 @@
 {
- "updated": "2026-12-23T10:00:28.487Z",
+ "updated": "2026-12-23T17:17:29.550Z",
  "items": [
   {
-   "title": "Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
-   "link": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
+   "title": "Latest news bulletin | December 23rd, 2026 – Evening",
+   "link": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-evening",
    "source": "Euronews",
-   "date": "2026-12-23T09:56:48.000Z"
+   "date": "2026-12-23T17:00:26.000Z"
   },
   {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "title": "Why Nobody Can Find a New Job",
+   "link": "https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new",
+   "source": "Hacker News",
+   "date": "2026-12-23T16:58:23.000Z"
+  },
+  {
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-23T16:56:28.000Z"
+  },
+  {
+   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-23T16:54:36.000Z"
+  },
+  {
+   "title": "OSS Scanner: Early results and updates",
+   "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "source": "Hacker News",
+   "date": "2026-12-23T16:41:44.000Z"
+  },
+  {
+   "title": "People in Lebanon adapt to protests and road closures",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T16:38:11.000Z"
+  },
+  {
+   "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+   "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T16:34:23.000Z"
+  },
+  {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "source": "Hacker News",
+   "date": "2026-12-23T16:29:20.000Z"
+  },
+  {
+   "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+   "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T16:12:58.000Z"
+  },
+  {
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-23T16:02:19.000Z"
+  },
+  {
+   "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+   "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T15:52:23.000Z"
+  },
+  {
+   "title": "Iran’s strategy for a wider war and building economic resilience",
+   "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T15:43:05.000Z"
+  },
+  {
+   "title": "The Economics of Shitposting",
+   "link": "https://artificialconfidence.com/p/the-economics-of-shitposting",
+   "source": "Hacker News",
+   "date": "2026-12-23T15:42:18.000Z"
+  },
+  {
+   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "source": "Guardian World",
+   "date": "2026-12-23T15:37:13.000Z"
+  },
+  {
+   "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
+   "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T15:35:54.000Z"
+  },
+  {
+   "title": "GLM-5.4 Weights Released",
+   "link": "https://huggingface.co/zai-org/GLM-5.4",
+   "source": "Hacker News",
+   "date": "2026-12-23T14:42:01.000Z"
+  },
+  {
+   "title": "Calgary Compression Challenge",
+   "link": "https://mattmahoney.net/dc/calgary.html",
+   "source": "Hacker News",
+   "date": "2026-12-23T14:32:22.000Z"
+  },
+  {
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-23T09:23:59.000Z"
+   "date": "2026-12-23T13:37:26.000Z"
   },
   {
-   "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-23T09:22:23.000Z"
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-23T12:36:17.000Z"
   },
   {
-   "title": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
-   "link": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
+   "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+   "link": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit",
    "source": "Euronews",
-   "date": "2026-12-23T09:17:51.000Z"
+   "date": "2026-12-23T12:11:39.000Z"
   },
   {
-   "title": "Some Thais joined Russian army 'voluntarily', others were deceived, says foreign minister",
-   "link": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
+   "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+   "link": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
    "source": "Euronews",
-   "date": "2026-12-23T09:11:32.000Z"
+   "date": "2026-12-23T12:08:24.000Z"
   },
   {
-   "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-   "link": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-23T09:11:30.000Z"
-  },
-  {
-   "title": "SpaceX recovers both stages of Starship rocket for the first time",
-   "link": "https://www.euronews.com/video/2026/12/23/spacex-recovers-both-stages-of-starship-rocket-for-the-first-time",
+   "title": "Harbin's giant snow sculptures and ice castles draw winter visitors",
+   "link": "https://www.euronews.com/video/2026/12/23/harbins-giant-snow-sculptures-and-ice-castles-draw-winter-visitors",
    "source": "Euronews",
-   "date": "2026-12-23T08:48:34.000Z"
+   "date": "2026-12-23T11:39:04.000Z"
   },
   {
-   "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
-   "link": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-23T08:42:43.000Z"
-  },
-  {
-   "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-23T08:33:21.000Z"
-  },
-  {
-   "title": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
-   "link": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
+   "title": "Latest news bulletin | December 23rd, 2026 – Midday",
+   "link": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday",
    "source": "Euronews",
-   "date": "2026-12-23T08:12:36.000Z"
+   "date": "2026-12-23T11:00:16.000Z"
+  },
+  {
+   "title": "'He can now rest in peace': Maradona's daughters and fans react to verdict",
+   "link": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict",
+   "source": "Euronews",
+   "date": "2026-12-23T10:55:42.000Z"
   },
   {
    "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
@@ -68,64 +152,16 @@
    "date": "2026-12-23T08:03:46.000Z"
   },
   {
-   "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-23T07:55:34.000Z"
-  },
-  {
-   "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-23T07:55:25.000Z"
-  },
-  {
-   "title": "Druids and visitors greet first post-solstice sunrise at Stonehenge",
-   "link": "https://www.euronews.com/video/2026/12/23/druids-and-visitors-greet-first-post-solstice-sunrise-at-stonehenge",
-   "source": "Euronews",
-   "date": "2026-12-23T07:38:03.000Z"
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-23T06:15:28.000Z"
-  },
-  {
    "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
    "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
    "source": "Guardian World",
    "date": "2026-12-23T06:00:25.000Z"
   },
   {
-   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-   "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-23T01:18:57.000Z"
-  },
-  {
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-23T01:08:35.000Z"
-  },
-  {
    "title": "US homeland security orders Somali refugees to leave country or be deported",
    "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
    "source": "Guardian World",
    "date": "2026-12-23T00:55:17.000Z"
-  },
-  {
-   "title": "Chile charges Anglo American executives over copper mine river spill",
-   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "source": "Guardian World",
-   "date": "2026-12-23T00:44:34.000Z"
-  },
-  {
-   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-23T00:36:26.000Z"
   },
   {
    "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",

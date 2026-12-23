@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-22T21:58:16.622Z",
+ "updated": "2026-12-23T02:21:08.635Z",
  "items": [
+  {
+   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T01:49:45.000Z"
+  },
+  {
+   "title": "Anti-Eisenkot government protests in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T01:48:47.000Z"
+  },
+  {
+   "title": "Clint Eastwood Dead at 96",
+   "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "source": "Hacker News",
+   "date": "2026-12-23T01:42:43.000Z"
+  },
+  {
+   "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T01:20:45.000Z"
+  },
+  {
+   "title": "Tiny Hat Linux – the new distro for old computers",
+   "link": "https://github.com/xyproto/tinyhat",
+   "source": "Hacker News",
+   "date": "2026-12-23T01:16:36.000Z"
+  },
+  {
+   "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+   "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T01:08:42.000Z"
+  },
+  {
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-23T01:08:35.000Z"
+  },
+  {
+   "title": "US homeland security orders Somali refugees to leave country or be deported",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+   "source": "Guardian World",
+   "date": "2026-12-23T00:55:17.000Z"
+  },
+  {
+   "title": "SpaceX completes historic double-catch of orbital rocket",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T00:47:26.000Z"
+  },
+  {
+   "title": "Chile charges Anglo American executives over copper mine river spill",
+   "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "source": "Guardian World",
+   "date": "2026-12-23T00:44:34.000Z"
+  },
+  {
+   "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+   "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-23T00:33:28.000Z"
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "link": "https://news.ycombinator.com/item?id=51016411",
+   "source": "Hacker News",
+   "date": "2026-12-23T00:28:03.000Z"
+  },
+  {
+   "title": "What made Bell Labs special? (2012) [pdf]",
+   "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+   "source": "Hacker News",
+   "date": "2026-12-23T00:16:32.000Z"
+  },
+  {
+   "title": "A woman who mapped the moon",
+   "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+   "source": "Hacker News",
+   "date": "2026-12-23T00:08:06.000Z"
+  },
+  {
+   "title": "I love you, William Morris",
+   "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+   "source": "Hacker News",
+   "date": "2026-12-23T00:06:52.000Z"
+  },
+  {
+   "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
+   "link": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+   "source": "Euronews",
+   "date": "2026-12-22T23:21:40.000Z"
+  },
   {
    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
@@ -8,52 +104,10 @@
    "date": "2026-12-22T21:32:03.000Z"
   },
   {
-   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-22T21:31:52.000Z"
-  },
-  {
-   "title": "Are Hezbollah protests an existential fight?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-22T21:26:19.000Z"
-  },
-  {
-   "title": "Blackouts and high prices dim Christmas in Cuba",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-22T21:21:46.000Z"
-  },
-  {
    "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
    "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
    "source": "Euronews",
    "date": "2026-12-22T21:21:10.000Z"
-  },
-  {
-   "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-22T21:19:02.000Z"
-  },
-  {
-   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-   "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-22T21:09:30.000Z"
-  },
-  {
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-22T21:08:21.000Z"
-  },
-  {
-   "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-   "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-22T20:57:23.000Z"
   },
   {
    "title": "SpaceX makes historic double catch of Starship rocket",
@@ -98,18 +152,6 @@
    "date": "2026-12-22T17:00:26.000Z"
   },
   {
-   "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-   "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-   "source": "Guardian World",
-   "date": "2026-12-22T15:57:53.000Z"
-  },
-  {
-   "title": "Underwater Santa spreads Christmas cheer at Kuala Lumpur aquarium",
-   "link": "https://www.euronews.com/video/2026/12/22/underwater-santa-spreads-christmas-cheer-at-kuala-lumpur-aquarium",
-   "source": "Euronews",
-   "date": "2026-12-22T15:11:08.000Z"
-  },
-  {
    "title": "China and EU criticise US move to restrict AI chip exports",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -138,12 +180,6 @@
    "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
    "source": "Guardian World",
    "date": "2026-12-20T06:00:59.000Z"
-  },
-  {
-   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-   "source": "Guardian World",
-   "date": "2026-12-18T20:06:26.000Z"
   }
  ]
 }

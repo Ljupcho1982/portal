@@ -1,113 +1,137 @@
 {
- "updated": "2026-12-25T10:33:53.238Z",
+ "updated": "2026-12-25T17:46:19.590Z",
  "items": [
   {
-   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T10:04:12.000Z"
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-25T17:30:13.000Z"
   },
   {
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+   "link": "https://github.com/ErikHellman/kiri/",
+   "source": "Hacker News",
+   "date": "2026-12-25T17:15:56.000Z"
+  },
+  {
+   "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+   "link": "https://microsprite.com/",
+   "source": "Hacker News",
+   "date": "2026-12-25T17:03:56.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 25th, 2026 – Evening",
+   "link": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening",
+   "source": "Euronews",
+   "date": "2026-12-25T17:00:26.000Z"
+  },
+  {
+   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+   "link": "https://rejigged.app/",
+   "source": "Hacker News",
+   "date": "2026-12-25T16:49:28.000Z"
+  },
+  {
+   "title": "I think I suffer from what I'd call AGI nihilism",
+   "link": "https://twitter.com/nicbstme/status/2135928039590805633",
+   "source": "Hacker News",
+   "date": "2026-12-25T16:47:52.000Z"
+  },
+  {
+   "title": "Japan approves a record €77.3 billion defence budget",
+   "link": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+   "source": "Euronews",
+   "date": "2026-12-25T16:29:51.000Z"
+  },
+  {
+   "title": "Christmas HN Edition?",
+   "link": "https://news.ycombinator.com/item?id=51050983",
+   "source": "Hacker News",
+   "date": "2026-12-25T16:21:43.000Z"
+  },
+  {
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T16:09:27.000Z"
+  },
+  {
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-25T16:09:00.000Z"
+  },
+  {
+   "title": "Inference Cooperative is AI under users' control",
+   "link": "https://docs.inference.coop/",
+   "source": "Hacker News",
+   "date": "2026-12-25T15:49:54.000Z"
+  },
+  {
+   "title": "Europe’s far right says it is saving Christmas; but from whom?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T15:11:51.000Z"
+  },
+  {
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T15:10:00.000Z"
+  },
+  {
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T15:02:20.000Z"
+  },
+  {
+   "title": "King Charles III leads royal family at Sandringham Christmas service",
+   "link": "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
+   "source": "Euronews",
+   "date": "2026-12-25T15:00:53.000Z"
+  },
+  {
+   "title": "Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address",
+   "link": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
+   "source": "Euronews",
+   "date": "2026-12-25T14:42:15.000Z"
+  },
+  {
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T14:29:32.000Z"
+  },
+  {
+   "title": "China launches remote-sensing satellites",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T14:28:11.000Z"
+  },
+  {
+   "title": "China warns of global economic chaos over US chip law",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-25T14:01:20.000Z"
+  },
+  {
+   "title": "Merlin Theatre hosts Hungary's largest Christmas food distribution",
+   "link": "https://www.euronews.com/2026/12/25/merlin-theatre-hosts-hungarys-largest-christmas-food-distribution",
+   "source": "Euronews",
+   "date": "2026-12-25T13:32:32.000Z"
+  },
+  {
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-25T09:57:25.000Z"
+   "date": "2026-12-25T13:03:48.000Z"
   },
   {
-   "title": "Israeli army probe finds it killed its own soldier in Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T09:54:06.000Z"
-  },
-  {
-   "title": "The language of Jesus, on the lips of Syria’s children",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T09:28:42.000Z"
-  },
-  {
-   "title": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
-   "link": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+   "title": "Pope Leo XIV leads Christmas Eve Mass in Vatican City, urges global peace",
+   "link": "https://www.euronews.com/video/2026/12/25/pope-leo-xiv-leads-christmas-eve-mass-in-vatican-city-urges-global-peace",
    "source": "Euronews",
-   "date": "2026-12-25T09:03:19.000Z"
-  },
-  {
-   "title": "Syrians celebrate Christmas amid instability",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T09:00:52.000Z"
-  },
-  {
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T08:54:51.000Z"
-  },
-  {
-   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T08:49:21.000Z"
-  },
-  {
-   "title": "Norad’s Santa tracker follows Father Christmas delivering billions of gifts",
-   "link": "https://www.euronews.com/video/2026/12/25/norads-santa-tracker-follows-father-christmas-delivering-billions-of-gifts",
-   "source": "Euronews",
-   "date": "2026-12-25T08:05:21.000Z"
-  },
-  {
-   "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
-   "link": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
-   "source": "Euronews",
-   "date": "2026-12-25T07:28:53.000Z"
-  },
-  {
-   "title": "CollectWise (YC F24) Is Hiring",
-   "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-   "source": "Hacker News",
-   "date": "2026-12-25T07:01:20.000Z"
-  },
-  {
-   "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-   "link": "https://regolith-desktop.com/",
-   "source": "Hacker News",
-   "date": "2026-12-25T06:44:12.000Z"
-  },
-  {
-   "title": "Latest news bulletin | December 25th, 2026 – Morning",
-   "link": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-morning",
-   "source": "Euronews",
-   "date": "2026-12-25T06:00:32.000Z"
-  },
-  {
-   "title": "Evenlab, a new color space",
-   "link": "https://meetevenlab.vercel.app/",
-   "source": "Hacker News",
-   "date": "2026-12-25T05:54:30.000Z"
-  },
-  {
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "source": "Hacker News",
-   "date": "2026-12-25T05:34:38.000Z"
-  },
-  {
-   "title": "Windows 3.1 source code from OS/2 leaked",
-   "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-   "source": "Hacker News",
-   "date": "2026-12-25T04:43:34.000Z"
-  },
-  {
-   "title": "Anacron was backdoored, what now",
-   "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-   "source": "Hacker News",
-   "date": "2026-12-25T03:05:17.000Z"
-  },
-  {
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-25T01:21:15.000Z"
+   "date": "2026-12-25T11:59:56.000Z"
   },
   {
    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -120,30 +144,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-24T19:16:27.000Z"
-  },
-  {
-   "title": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
-   "link": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project",
-   "source": "Euronews",
-   "date": "2026-12-24T17:12:14.000Z"
-  },
-  {
-   "title": "Latest news bulletin | December 24th, 2026 – Evening",
-   "link": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening",
-   "source": "Euronews",
-   "date": "2026-12-24T17:00:26.000Z"
-  },
-  {
-   "title": "Belgium's king uses Christmas message to call for end to political crisis",
-   "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-24T16:58:08.000Z"
-  },
-  {
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-24T15:31:12.000Z"
   },
   {
    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",

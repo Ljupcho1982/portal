@@ -1,71 +1,113 @@
 {
- "updated": "2026-12-25T03:07:32.150Z",
+ "updated": "2026-12-25T10:33:53.238Z",
  "items": [
   {
-   "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-25T02:37:00.000Z"
+   "date": "2026-12-25T10:04:12.000Z"
   },
   {
-   "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T02:30:55.000Z"
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-25T09:57:25.000Z"
   },
   {
-   "title": "Can Libya overcome its divisions and build a unified army?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+   "title": "Israeli army probe finds it killed its own soldier in Gaza",
+   "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-25T02:30:16.000Z"
+   "date": "2026-12-25T09:54:06.000Z"
   },
   {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "title": "The language of Jesus, on the lips of Syria’s children",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T09:28:42.000Z"
+  },
+  {
+   "title": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+   "link": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+   "source": "Euronews",
+   "date": "2026-12-25T09:03:19.000Z"
+  },
+  {
+   "title": "Syrians celebrate Christmas amid instability",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T09:00:52.000Z"
+  },
+  {
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T08:54:51.000Z"
+  },
+  {
+   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-25T08:49:21.000Z"
+  },
+  {
+   "title": "Norad’s Santa tracker follows Father Christmas delivering billions of gifts",
+   "link": "https://www.euronews.com/video/2026/12/25/norads-santa-tracker-follows-father-christmas-delivering-billions-of-gifts",
+   "source": "Euronews",
+   "date": "2026-12-25T08:05:21.000Z"
+  },
+  {
+   "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
+   "link": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+   "source": "Euronews",
+   "date": "2026-12-25T07:28:53.000Z"
+  },
+  {
+   "title": "CollectWise (YC F24) Is Hiring",
+   "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+   "source": "Hacker News",
+   "date": "2026-12-25T07:01:20.000Z"
+  },
+  {
+   "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+   "link": "https://regolith-desktop.com/",
+   "source": "Hacker News",
+   "date": "2026-12-25T06:44:12.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 25th, 2026 – Morning",
+   "link": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-morning",
+   "source": "Euronews",
+   "date": "2026-12-25T06:00:32.000Z"
+  },
+  {
+   "title": "Evenlab, a new color space",
+   "link": "https://meetevenlab.vercel.app/",
+   "source": "Hacker News",
+   "date": "2026-12-25T05:54:30.000Z"
+  },
+  {
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "source": "Hacker News",
+   "date": "2026-12-25T05:34:38.000Z"
+  },
+  {
+   "title": "Windows 3.1 source code from OS/2 leaked",
+   "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+   "source": "Hacker News",
+   "date": "2026-12-25T04:43:34.000Z"
+  },
+  {
+   "title": "Anacron was backdoored, what now",
+   "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "source": "Hacker News",
+   "date": "2026-12-25T03:05:17.000Z"
+  },
+  {
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-25T01:21:15.000Z"
-  },
-  {
-   "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T01:19:07.000Z"
-  },
-  {
-   "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-   "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T01:15:21.000Z"
-  },
-  {
-   "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-   "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-   "source": "Hacker News",
-   "date": "2026-12-25T01:04:56.000Z"
-  },
-  {
-   "title": "A Christmas message from the International Space Station",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T00:36:09.000Z"
-  },
-  {
-   "title": "Ombrine – a web browser written from scratch in Go",
-   "link": "https://github.com/ombrine/ombrine",
-   "source": "Hacker News",
-   "date": "2026-12-24T22:37:23.000Z"
-  },
-  {
-   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-   "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-   "source": "Hacker News",
-   "date": "2026-12-24T21:58:46.000Z"
-  },
-  {
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "link": "https://calif.io/research/airdrop",
-   "source": "Hacker News",
-   "date": "2026-12-24T21:42:31.000Z"
   },
   {
    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -74,28 +116,10 @@
    "date": "2026-12-24T20:56:02.000Z"
   },
   {
-   "title": "Roc is sans-io",
-   "link": "https://arjunbajaj.com/roc-is-sans-io/",
-   "source": "Hacker News",
-   "date": "2026-12-24T20:40:16.000Z"
-  },
-  {
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "source": "Hacker News",
-   "date": "2026-12-24T19:48:05.000Z"
-  },
-  {
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-24T19:16:27.000Z"
-  },
-  {
-   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-24T17:14:35.000Z"
   },
   {
    "title": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
@@ -116,18 +140,6 @@
    "date": "2026-12-24T16:58:08.000Z"
   },
   {
-   "title": "Three dead, seven injured in Damascus taxi explosion",
-   "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
-   "source": "Euronews",
-   "date": "2026-12-24T16:29:22.000Z"
-  },
-  {
-   "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
-   "link": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
-   "source": "Euronews",
-   "date": "2026-12-24T16:11:33.000Z"
-  },
-  {
    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -138,18 +150,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
    "source": "Guardian World",
    "date": "2026-12-24T15:23:55.000Z"
-  },
-  {
-   "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-   "link": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
-   "source": "Euronews",
-   "date": "2026-12-24T15:21:07.000Z"
-  },
-  {
-   "title": "Closest supermoon since 2018 rises over Christ the Redeemer in Rio",
-   "link": "https://www.euronews.com/video/2026/12/24/closest-supermoon-since-2018-rises-over-christ-the-redeemer-in-rio",
-   "source": "Euronews",
-   "date": "2026-12-24T14:58:37.000Z"
   },
   {
    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",

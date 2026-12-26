@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-26T16:25:25.087Z",
+ "updated": "2026-12-26T20:54:22.492Z",
  "items": [
+  {
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-26T20:45:16.000Z"
+  },
+  {
+   "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T20:22:46.000Z"
+  },
+  {
+   "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+   "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
+   "source": "Euronews",
+   "date": "2026-12-26T19:36:14.000Z"
+  },
+  {
+   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T19:31:34.000Z"
+  },
+  {
+   "title": "Can the US block China’s access to AI chips?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T19:04:00.000Z"
+  },
+  {
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-26T19:03:59.000Z"
+  },
+  {
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T18:44:12.000Z"
+  },
+  {
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-26T18:27:47.000Z"
+  },
+  {
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T17:54:47.000Z"
+  },
+  {
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "source": "Hacker News",
+   "date": "2026-12-26T17:35:31.000Z"
+  },
+  {
+   "title": "Peruvians fight on Christmas Day to settle disputes",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T17:24:30.000Z"
+  },
+  {
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "link": "https://news.ycombinator.com/item?id=51063812",
+   "source": "Hacker News",
+   "date": "2026-12-26T17:23:59.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 26th, 2026 – Evening",
+   "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
+   "source": "Euronews",
+   "date": "2026-12-26T17:00:26.000Z"
+  },
+  {
+   "title": "My blog does not have DNSSEC any more",
+   "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+   "source": "Hacker News",
+   "date": "2026-12-26T16:48:44.000Z"
+  },
+  {
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-26T16:48:08.000Z"
+  },
+  {
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "link": "https://news.ycombinator.com/item?id=51063238",
+   "source": "Hacker News",
+   "date": "2026-12-26T16:42:17.000Z"
+  },
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source": "Hacker News",
+   "date": "2026-12-26T16:19:19.000Z"
+  },
   {
    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
    "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
@@ -8,88 +110,10 @@
    "date": "2026-12-26T16:14:23.000Z"
   },
   {
-   "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T15:46:05.000Z"
-  },
-  {
-   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-   "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T15:43:43.000Z"
-  },
-  {
-   "title": "Hezbollah supporters block Beirut airport road as protests resume",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T15:42:01.000Z"
-  },
-  {
-   "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-   "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "title": "Global Blackboard service outage due to security incident",
+   "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
    "source": "Hacker News",
-   "date": "2026-12-26T15:33:02.000Z"
-  },
-  {
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-   "link": "https://github.com/CyberTofue/Superintelligence-1",
-   "source": "Hacker News",
-   "date": "2026-12-26T15:29:30.000Z"
-  },
-  {
-   "title": "Ukrainian war widow joins border guards after husband’s death",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T15:27:40.000Z"
-  },
-  {
-   "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-   "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-   "source": "Hacker News",
-   "date": "2026-12-26T15:20:23.000Z"
-  },
-  {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-26T15:19:58.000Z"
-  },
-  {
-   "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T15:13:38.000Z"
-  },
-  {
-   "title": "Everyone is building something and no one is using anything",
-   "link": "https://news.ycombinator.com/item?id=51061881",
-   "source": "Hacker News",
-   "date": "2026-12-26T15:10:46.000Z"
-  },
-  {
-   "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T15:05:29.000Z"
-  },
-  {
-   "title": "The Bitter Lesson of Biology",
-   "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-   "source": "Hacker News",
-   "date": "2026-12-26T14:51:39.000Z"
-  },
-  {
-   "title": "We are investigating a security incident affecting the Gem platform",
-   "link": "https://status.gem.com",
-   "source": "Hacker News",
-   "date": "2026-12-26T14:28:07.000Z"
-  },
-  {
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-26T13:50:26.000Z"
+   "date": "2026-12-26T16:09:16.000Z"
   },
   {
    "title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
@@ -104,16 +128,10 @@
    "date": "2026-12-26T13:09:31.000Z"
   },
   {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-26T13:05:14.000Z"
-  },
-  {
-   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-26T12:10:29.000Z"
   },
   {
    "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
@@ -144,24 +162,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
    "source": "Guardian World",
    "date": "2026-12-26T07:15:27.000Z"
-  },
-  {
-   "title": "Latest news bulletin | December 26th, 2026 – Morning",
-   "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
-   "source": "Euronews",
-   "date": "2026-12-26T06:00:32.000Z"
-  },
-  {
-   "title": "Japan's defence minister admits failures over soldier's death",
-   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-26T05:10:00.000Z"
-  },
-  {
-   "title": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
-   "link": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
-   "source": "Euronews",
-   "date": "2026-12-25T19:36:27.000Z"
   },
   {
    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",

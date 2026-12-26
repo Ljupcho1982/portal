@@ -1,83 +1,107 @@
 {
- "updated": "2026-12-26T03:01:06.026Z",
+ "updated": "2026-12-26T09:59:40.583Z",
  "items": [
   {
-   "title": "US warship spotted off Cuban coast as fears of strike grow",
-   "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+   "title": "‘Declaration of war’: What’s happening along the Sudan-Ethiopia border?",
+   "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-26T02:38:16.000Z"
+   "date": "2026-12-26T09:48:32.000Z"
   },
   {
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T09:35:41.000Z"
+  },
+  {
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-26T02:03:46.000Z"
+   "date": "2026-12-26T09:35:19.000Z"
   },
   {
-   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-   "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T09:08:28.000Z"
+  },
+  {
+   "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T08:46:41.000Z"
+  },
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-26T08:34:20.000Z"
+  },
+  {
+   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+   "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "source": "Guardian World",
+   "date": "2026-12-26T08:00:17.000Z"
+  },
+  {
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T07:55:15.000Z"
+  },
+  {
+   "title": "At least 14 people killed in retirement home fire in southern Brazil",
+   "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T07:30:35.000Z"
+  },
+  {
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "source": "Guardian World",
+   "date": "2026-12-26T07:15:27.000Z"
+  },
+  {
+   "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+   "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
    "source": "Hacker News",
-   "date": "2026-12-26T01:55:21.000Z"
+   "date": "2026-12-26T07:02:46.000Z"
   },
   {
-   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-   "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T01:27:27.000Z"
+   "title": "Happy Eyeballs v3 in Firefox",
+   "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+   "source": "Hacker News",
+   "date": "2026-12-26T06:49:32.000Z"
   },
   {
-   "title": "Israeli military officer tells class to shoot four-year-old children",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T01:08:32.000Z"
+   "title": "Bookworm is a 3D PDF reader",
+   "link": "https://github.com/resarytrew/bookworm",
+   "source": "Hacker News",
+   "date": "2026-12-26T06:32:15.000Z"
   },
   {
-   "title": "Iranians mark Christmas amid war and economic hardship",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T01:01:03.000Z"
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "source": "Hacker News",
+   "date": "2026-12-26T06:21:09.000Z"
   },
   {
-   "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+   "title": "Latest news bulletin | December 26th, 2026 – Morning",
+   "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
+   "source": "Euronews",
+   "date": "2026-12-26T06:00:32.000Z"
+  },
+  {
+   "title": "In-browser STM32 bare metal Arduino-like IDE",
+   "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+   "source": "Hacker News",
+   "date": "2026-12-26T01:53:14.000Z"
+  },
+  {
+   "title": "Thin NbP wires outperform copper in computer chips",
    "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
    "source": "Hacker News",
    "date": "2026-12-26T00:39:14.000Z"
-  },
-  {
-   "title": "Dolphin Progress Release 2612",
-   "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-   "source": "Hacker News",
-   "date": "2026-12-26T00:37:41.000Z"
-  },
-  {
-   "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T00:28:49.000Z"
-  },
-  {
-   "title": "Bash is the only tool a coding agent needs",
-   "link": "https://ytimesy.com/blog/bash-only",
-   "source": "Hacker News",
-   "date": "2026-12-26T00:25:10.000Z"
-  },
-  {
-   "title": "Hardening Neural Networks for Space",
-   "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-   "source": "Hacker News",
-   "date": "2026-12-26T00:19:57.000Z"
-  },
-  {
-   "title": "King Charles warns of technology’s potential for harm in Christmas message",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T00:19:26.000Z"
-  },
-  {
-   "title": "Evil Attractor States in LLMs",
-   "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "source": "Hacker News",
-   "date": "2026-12-25T23:17:07.000Z"
   },
   {
    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -110,12 +134,6 @@
    "date": "2026-12-25T16:29:51.000Z"
   },
   {
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-25T16:09:00.000Z"
-  },
-  {
    "title": "King Charles III leads royal family at Sandringham Christmas service",
    "link": "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
    "source": "Euronews",
@@ -134,22 +152,10 @@
    "date": "2026-12-25T14:01:20.000Z"
   },
   {
-   "title": "Merlin Theatre hosts Hungary's largest Christmas food distribution",
-   "link": "https://www.euronews.com/2026/12/25/merlin-theatre-hosts-hungarys-largest-christmas-food-distribution",
-   "source": "Euronews",
-   "date": "2026-12-25T13:32:32.000Z"
-  },
-  {
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-24T19:16:27.000Z"
-  },
-  {
-   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "source": "Guardian World",
-   "date": "2026-12-24T15:23:55.000Z"
+   "date": "2026-12-25T00:22:28.000Z"
   },
   {
    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
@@ -174,12 +180,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
    "source": "Guardian World",
    "date": "2026-12-22T05:00:56.000Z"
-  },
-  {
-   "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-   "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-   "source": "Guardian World",
-   "date": "2026-12-21T16:37:32.000Z"
   }
  ]
 }

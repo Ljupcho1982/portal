@@ -1,89 +1,89 @@
 {
- "updated": "2026-12-25T22:55:50.905Z",
+ "updated": "2026-12-26T03:01:06.026Z",
  "items": [
   {
-   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "title": "US warship spotted off Cuban coast as fears of strike grow",
+   "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T02:38:16.000Z"
+  },
+  {
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-25T22:23:34.000Z"
+   "date": "2026-12-26T02:03:46.000Z"
   },
   {
-   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T22:13:39.000Z"
-  },
-  {
-   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T21:58:09.000Z"
-  },
-  {
-   "title": "Show HN: Zr – Ruby compiler written in Ruby",
-   "link": "https://github.com/ryanseys/zr",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
    "source": "Hacker News",
-   "date": "2026-12-25T21:17:37.000Z"
+   "date": "2026-12-26T01:55:21.000Z"
+  },
+  {
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T01:27:27.000Z"
+  },
+  {
+   "title": "Israeli military officer tells class to shoot four-year-old children",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T01:08:32.000Z"
+  },
+  {
+   "title": "Iranians mark Christmas amid war and economic hardship",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T01:01:03.000Z"
+  },
+  {
+   "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+   "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "source": "Hacker News",
+   "date": "2026-12-26T00:39:14.000Z"
+  },
+  {
+   "title": "Dolphin Progress Release 2612",
+   "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+   "source": "Hacker News",
+   "date": "2026-12-26T00:37:41.000Z"
+  },
+  {
+   "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T00:28:49.000Z"
+  },
+  {
+   "title": "Bash is the only tool a coding agent needs",
+   "link": "https://ytimesy.com/blog/bash-only",
+   "source": "Hacker News",
+   "date": "2026-12-26T00:25:10.000Z"
+  },
+  {
+   "title": "Hardening Neural Networks for Space",
+   "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "source": "Hacker News",
+   "date": "2026-12-26T00:19:57.000Z"
+  },
+  {
+   "title": "King Charles warns of technology’s potential for harm in Christmas message",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T00:19:26.000Z"
+  },
+  {
+   "title": "Evil Attractor States in LLMs",
+   "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "source": "Hacker News",
+   "date": "2026-12-25T23:17:07.000Z"
   },
   {
    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-25T21:15:05.000Z"
-  },
-  {
-   "title": "/visualize (open-source skill to visualize anything)",
-   "link": "https://aaryan1524.github.io/Visualize/",
-   "source": "Hacker News",
-   "date": "2026-12-25T21:11:10.000Z"
-  },
-  {
-   "title": "UK homeless remain on streets despite PM’s festive pledge",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T20:56:10.000Z"
-  },
-  {
-   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T20:51:52.000Z"
-  },
-  {
-   "title": "Recreation of the EIM-1 wedding alignment incident",
-   "link": "https://heartofthelake.art/",
-   "source": "Hacker News",
-   "date": "2026-12-25T20:44:57.000Z"
-  },
-  {
-   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "link": "https://github.com/daedlock/hyperbox",
-   "source": "Hacker News",
-   "date": "2026-12-25T20:26:59.000Z"
-  },
-  {
-   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T20:18:38.000Z"
-  },
-  {
-   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-25T20:12:52.000Z"
-  },
-  {
-   "title": "I Built a Ruby Compiler",
-   "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-   "source": "Hacker News",
-   "date": "2026-12-25T20:05:39.000Z"
-  },
-  {
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "link": "https://news.ycombinator.com/item?id=51053147",
-   "source": "Hacker News",
-   "date": "2026-12-25T19:53:20.000Z"
   },
   {
    "title": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",

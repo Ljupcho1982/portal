@@ -1,77 +1,131 @@
 {
- "updated": "2026-12-27T14:38:59.326Z",
+ "updated": "2026-12-27T19:47:46.441Z",
  "items": [
   {
-   "title": "Ask HN: What software is made by humans?",
-   "link": "https://news.ycombinator.com/item?id=51073954",
+   "title": "The anime girl blocking bots from websites",
+   "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
    "source": "Hacker News",
-   "date": "2026-12-27T14:08:15.000Z"
+   "date": "2026-12-27T19:34:00.000Z"
   },
   {
-   "title": "Tracking the US warship spotted off Cuba",
-   "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+   "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
    "source": "Al Jazeera",
-   "date": "2026-12-27T14:02:39.000Z"
+   "date": "2026-12-27T19:27:35.000Z"
+  },
+  {
+   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+   "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T19:20:39.000Z"
+  },
+  {
+   "title": "Things AI won't do in 2027",
+   "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "source": "Hacker News",
+   "date": "2026-12-27T19:18:59.000Z"
+  },
+  {
+   "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+   "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T19:04:23.000Z"
+  },
+  {
+   "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T18:46:51.000Z"
+  },
+  {
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "source": "Hacker News",
+   "date": "2026-12-27T18:46:34.000Z"
+  },
+  {
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T18:18:37.000Z"
+  },
+  {
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T18:04:36.000Z"
+  },
+  {
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T18:01:45.000Z"
+  },
+  {
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T17:51:10.000Z"
+  },
+  {
+   "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+   "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+   "source": "Euronews",
+   "date": "2026-12-27T17:22:03.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 27th, 2026 – Evening",
+   "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
+   "source": "Euronews",
+   "date": "2026-12-27T17:00:26.000Z"
+  },
+  {
+   "title": "Windows 3.1 source code leaked",
+   "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "source": "Hacker News",
+   "date": "2026-12-27T16:58:30.000Z"
+  },
+  {
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "link": "http://chunkofcoal.com/posts/gpu-json/",
+   "source": "Hacker News",
+   "date": "2026-12-27T16:51:00.000Z"
+  },
+  {
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "source": "Guardian World",
+   "date": "2026-12-27T16:48:23.000Z"
+  },
+  {
+   "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+   "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+   "source": "Hacker News",
+   "date": "2026-12-27T16:16:26.000Z"
+  },
+  {
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T15:37:15.000Z"
+  },
+  {
+   "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+   "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+   "source": "Euronews",
+   "date": "2026-12-27T15:26:28.000Z"
+  },
+  {
+   "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+   "link": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+   "source": "Euronews",
+   "date": "2026-12-27T15:10:04.000Z"
   },
   {
    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-27T13:34:38.000Z"
-  },
-  {
-   "title": "Israeli forces bombard several areas of southern Syria",
-   "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T13:09:16.000Z"
-  },
-  {
-   "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-   "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T13:07:15.000Z"
-  },
-  {
-   "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-   "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T13:03:18.000Z"
-  },
-  {
-   "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
-   "link": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T13:00:54.000Z"
-  },
-  {
-   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T12:53:59.000Z"
-  },
-  {
-   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-   "link": "https://news.ycombinator.com/item?id=51073273",
-   "source": "Hacker News",
-   "date": "2026-12-27T12:48:39.000Z"
-  },
-  {
-   "title": "Why you should still hire human engineers",
-   "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
-   "source": "Hacker News",
-   "date": "2026-12-27T12:42:29.000Z"
-  },
-  {
-   "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-   "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T12:35:57.000Z"
-  },
-  {
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T12:01:12.000Z"
   },
   {
    "title": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
@@ -86,46 +140,10 @@
    "date": "2026-12-27T11:27:19.000Z"
   },
   {
-   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-   "link": "https://eprint.iacr.org/2026/3595",
-   "source": "Hacker News",
-   "date": "2026-12-27T11:10:56.000Z"
-  },
-  {
    "title": "Latest news bulletin | December 27th, 2026 – Midday",
    "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
    "source": "Euronews",
    "date": "2026-12-27T11:00:15.000Z"
-  },
-  {
-   "title": "He was one of the World's most wanted men. So he bought a west African country",
-   "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-   "source": "Hacker News",
-   "date": "2026-12-27T10:48:46.000Z"
-  },
-  {
-   "title": "Asahi Linux Progress Linux 7.4",
-   "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "source": "Hacker News",
-   "date": "2026-12-27T10:13:54.000Z"
-  },
-  {
-   "title": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
-   "link": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
-   "source": "Euronews",
-   "date": "2026-12-27T09:49:15.000Z"
-  },
-  {
-   "title": "At least 31 police officers injured as anti-government protests continue in Israel",
-   "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
-   "source": "Euronews",
-   "date": "2026-12-27T09:39:34.000Z"
-  },
-  {
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T09:18:03.000Z"
   },
   {
    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
@@ -138,18 +156,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-27T08:33:11.000Z"
-  },
-  {
-   "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-   "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
-   "source": "Euronews",
-   "date": "2026-12-27T08:14:37.000Z"
-  },
-  {
-   "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-   "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-   "source": "Euronews",
-   "date": "2026-12-27T07:00:36.000Z"
   },
   {
    "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
@@ -174,12 +180,6 @@
    "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
    "source": "Guardian World",
    "date": "2026-12-23T06:00:25.000Z"
-  },
-  {
-   "title": "US homeland security orders Somali refugees to leave country or be deported",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-   "source": "Guardian World",
-   "date": "2026-12-23T00:55:17.000Z"
   }
  ]
 }

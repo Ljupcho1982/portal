@@ -1,59 +1,113 @@
 {
- "updated": "2026-12-27T00:49:24.744Z",
+ "updated": "2026-12-27T07:15:59.265Z",
  "items": [
   {
-   "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+   "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+   "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+   "source": "Euronews",
+   "date": "2026-12-27T07:00:36.000Z"
+  },
+  {
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T06:48:17.000Z"
+  },
+  {
+   "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T06:03:04.000Z"
+  },
+  {
+   "title": "Latest news bulletin | December 27th, 2026 – Morning",
+   "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-morning",
+   "source": "Euronews",
+   "date": "2026-12-27T06:00:32.000Z"
+  },
+  {
+   "title": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+   "link": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
+   "source": "Euronews",
+   "date": "2026-12-27T05:15:30.000Z"
+  },
+  {
+   "title": "Europe builds world-class EVs – but will Americans pay the price?",
+   "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "source": "Hacker News",
+   "date": "2026-12-27T05:12:31.000Z"
+  },
+  {
+   "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T05:06:12.000Z"
+  },
+  {
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source": "Hacker News",
+   "date": "2026-12-27T04:46:00.000Z"
+  },
+  {
+   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "source": "Hacker News",
+   "date": "2026-12-27T04:36:46.000Z"
+  },
+  {
+   "title": "New Model Decay",
+   "link": "https://jeremycai.com/writing/new-model-decay",
+   "source": "Hacker News",
+   "date": "2026-12-27T04:25:33.000Z"
+  },
+  {
+   "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+   "link": "https://osaidefense.org/",
+   "source": "Hacker News",
+   "date": "2026-12-27T04:16:32.000Z"
+  },
+  {
+   "title": "Parrot – Find tests that pass without testing anything",
+   "link": "https://github.com/ghassan-gaidi/parrot",
+   "source": "Hacker News",
+   "date": "2026-12-27T04:11:48.000Z"
+  },
+  {
+   "title": "Israel releases footage of deadly airstrike in southern Syria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T04:11:01.000Z"
+  },
+  {
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T03:55:34.000Z"
+  },
+  {
+   "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T03:44:05.000Z"
+  },
+  {
+   "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T03:21:40.000Z"
+  },
+  {
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T02:07:06.000Z"
+  },
+  {
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-27T00:40:13.000Z"
-  },
-  {
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T00:38:41.000Z"
-  },
-  {
-   "title": "Arab bus driver attacked by group of yeshiva Jews",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T00:12:17.000Z"
-  },
-  {
-   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-   "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T00:00:02.000Z"
-  },
-  {
-   "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T00:00:00.000Z"
-  },
-  {
-   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T23:53:03.000Z"
-  },
-  {
-   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-   "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T23:26:07.000Z"
-  },
-  {
-   "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-   "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T23:25:44.000Z"
-  },
-  {
-   "title": "The Art of the Holzhausen",
-   "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-   "source": "Hacker News",
-   "date": "2026-12-26T23:19:56.000Z"
   },
   {
    "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
@@ -62,46 +116,10 @@
    "date": "2026-12-26T23:03:13.000Z"
   },
   {
-   "title": "Can AI Do Your Taxes? Not Quite Yet",
-   "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
-   "source": "Hacker News",
-   "date": "2026-12-26T22:49:13.000Z"
-  },
-  {
-   "title": "State of Obsidian 2026",
-   "link": "https://obsidian.md/2026/",
-   "source": "Hacker News",
-   "date": "2026-12-26T21:54:54.000Z"
-  },
-  {
-   "title": "Reflections on Gandhi (1949)",
-   "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-   "source": "Hacker News",
-   "date": "2026-12-26T21:38:21.000Z"
-  },
-  {
-   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-   "source": "Hacker News",
-   "date": "2026-12-26T21:18:28.000Z"
-  },
-  {
-   "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-   "link": "https://github.com/RavenscarAI/WholeChip",
-   "source": "Hacker News",
-   "date": "2026-12-26T21:03:07.000Z"
-  },
-  {
    "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
    "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
    "source": "Euronews",
    "date": "2026-12-26T19:36:14.000Z"
-  },
-  {
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-26T19:03:59.000Z"
   },
   {
    "title": "Latest news bulletin | December 26th, 2026 – Evening",
@@ -122,12 +140,6 @@
    "date": "2026-12-26T13:34:44.000Z"
   },
   {
-   "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-   "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-   "source": "Euronews",
-   "date": "2026-12-26T13:09:31.000Z"
-  },
-  {
    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
@@ -140,22 +152,10 @@
    "date": "2026-12-26T12:00:22.000Z"
   },
   {
-   "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-   "link": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-   "source": "Euronews",
-   "date": "2026-12-26T11:16:16.000Z"
-  },
-  {
    "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
    "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
    "source": "Guardian World",
    "date": "2026-12-26T11:00:21.000Z"
-  },
-  {
-   "title": "Latest news bulletin | December 26th, 2026 – Midday",
-   "link": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
-   "source": "Euronews",
-   "date": "2026-12-26T11:00:15.000Z"
   },
   {
    "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",

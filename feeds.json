@@ -1,155 +1,161 @@
 {
- "updated": "2027-01-01T08:20:27.578Z",
+ "updated": "2027-01-01T17:25:35.558Z",
  "items": [
   {
-   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2027-01-01T07:50:49.000Z"
+   "title": "TRELLIS.3",
+   "link": "https://microsoft.github.io/TRELLIS.3/",
+   "source": "Hacker News",
+   "date": "2027-01-01T17:06:58.000Z"
   },
   {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "title": "A list of disposable email domains",
+   "link": "https://github.com/disposable-email-domains/disposable-email-domains",
+   "source": "Hacker News",
+   "date": "2027-01-01T17:06:39.000Z"
+  },
+  {
+   "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+   "link": "https://www.workatastartup.com/jobs/130666",
+   "source": "Hacker News",
+   "date": "2027-01-01T17:00:54.000Z"
+  },
+  {
+   "title": "Latest news bulletin | January 1st, 2027 – Evening",
+   "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-evening",
+   "source": "Euronews",
+   "date": "2027-01-01T17:00:26.000Z"
+  },
+  {
+   "title": "Israeli tanks advance in southern Syria on first day of 2027",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2027-01-01T16:47:45.000Z"
+  },
+  {
+   "title": "Rambling About Solar Flux Cycles",
+   "link": "https://doctorsensei.com/rambling-about-solar-flux-cycles.html",
+   "source": "Hacker News",
+   "date": "2027-01-01T16:41:43.000Z"
+  },
+  {
+   "title": "Chongqing on Cyberpunk 35mm",
+   "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "source": "Hacker News",
+   "date": "2027-01-01T16:32:13.000Z"
+  },
+  {
+   "title": "Chinese astronauts ring in 2027 from orbit",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2027-01-01T16:30:47.000Z"
+  },
+  {
+   "title": "Crusader Kings III and AI Use",
+   "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source": "Hacker News",
+   "date": "2027-01-01T16:24:32.000Z"
+  },
+  {
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-01T16:22:45.000Z"
+  },
+  {
+   "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+   "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2027-01-01T16:00:13.000Z"
+  },
+  {
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "source": "Guardian World",
+   "date": "2027-01-01T15:49:49.000Z"
+  },
+  {
+   "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+   "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2027-01-01T15:48:31.000Z"
+  },
+  {
+   "title": "Kashmiri man mourns 28 family members killed in avalanche",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2027-01-01T15:42:13.000Z"
+  },
+  {
+   "title": "Cuba’s Castro makes first address since US attack",
+   "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2027-01-01T15:30:23.000Z"
+  },
+  {
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-01T15:21:46.000Z"
+  },
+  {
+   "title": "Thousands take icy New Year plunge at Scheveningen beach in the Netherlands",
+   "link": "https://www.euronews.com/video/2027/01/01/thousands-take-icy-new-year-plunge-at-scheveningen-beach-in-the-netherlands",
+   "source": "Euronews",
+   "date": "2027-01-01T15:02:59.000Z"
+  },
+  {
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "source": "Guardian World",
+   "date": "2027-01-01T14:59:02.000Z"
+  },
+  {
+   "title": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
+   "link": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow",
+   "source": "Euronews",
+   "date": "2027-01-01T13:50:42.000Z"
+  },
+  {
+   "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
+   "link": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire",
+   "source": "Euronews",
+   "date": "2027-01-01T13:25:24.000Z"
+  },
+  {
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-01T13:10:09.000Z"
+  },
+  {
+   "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+   "link": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+   "source": "Euronews",
+   "date": "2027-01-01T12:12:48.000Z"
+  },
+  {
+   "title": "In pictures: World rings in new year with spectacular celebrations",
+   "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-01T11:47:07.000Z"
+  },
+  {
+   "title": "Latest news bulletin | January 1st, 2027 – Midday",
+   "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday",
+   "source": "Euronews",
+   "date": "2027-01-01T11:00:15.000Z"
+  },
+  {
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2027-01-01T07:43:07.000Z"
+   "date": "2027-01-01T10:41:37.000Z"
   },
   {
-   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-   "link": "https://github.com/openai/codex/issues/71902",
-   "source": "Hacker News",
-   "date": "2027-01-01T07:21:10.000Z"
-  },
-  {
-   "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-   "link": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2027-01-01T07:19:03.000Z"
-  },
-  {
-   "title": "US planning commission approves Trump's DC golf course project despite public opposition",
-   "link": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
-   "source": "Euronews",
-   "date": "2027-01-01T07:13:41.000Z"
-  },
-  {
-   "title": "Eisenkot is carrying on Netanyahu’s settlement project",
-   "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2027-01-01T07:10:41.000Z"
-  },
-  {
-   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-   "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2027-01-01T07:10:27.000Z"
-  },
-  {
-   "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2027-01-01T07:08:24.000Z"
-  },
-  {
-   "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
-   "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2027-01-01T07:06:38.000Z"
-  },
-  {
-   "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-   "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2027-01-01T07:04:16.000Z"
-  },
-  {
-   "title": "Lower bills and less waste: How to make your New Year’s resolutions more sustainable",
-   "link": "https://www.euronews.com/2027/01/01/spend-less-eat-healthier-declutter-simple-new-years-resolutions-that-are-also-kind-to-the-",
-   "source": "Euronews",
-   "date": "2027-01-01T06:02:32.000Z"
-  },
-  {
-   "title": "Latest news bulletin | January 1st, 2027 – Morning",
-   "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-morning",
-   "source": "Euronews",
-   "date": "2027-01-01T06:00:32.000Z"
-  },
-  {
-   "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-   "link": "https://henrygetz.github.io/PhotoBomb3D/",
-   "source": "Hacker News",
-   "date": "2027-01-01T06:00:27.000Z"
-  },
-  {
-   "title": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
-   "link": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
-   "source": "Euronews",
-   "date": "2027-01-01T05:57:02.000Z"
-  },
-  {
-   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-   "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-   "source": "Hacker News",
-   "date": "2027-01-01T05:54:22.000Z"
-  },
-  {
-   "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
-   "link": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
-   "source": "Euronews",
-   "date": "2027-01-01T05:45:45.000Z"
-  },
-  {
-   "title": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
-   "link": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
-   "source": "Euronews",
-   "date": "2027-01-01T05:05:56.000Z"
-  },
-  {
-   "title": "The Joy of Kintsugi",
-   "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-   "source": "Hacker News",
-   "date": "2027-01-01T04:28:53.000Z"
-  },
-  {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2027-01-01T04:10:27.000Z"
-  },
-  {
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2027-01-01T02:52:11.000Z"
-  },
-  {
-   "title": "Keeping SSH keys off my laptop",
-   "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-   "source": "Hacker News",
-   "date": "2027-01-01T01:13:03.000Z"
-  },
-  {
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2027-01-01T01:08:55.000Z"
-  },
-  {
-   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-   "source": "Guardian World",
-   "date": "2027-01-01T01:02:27.000Z"
-  },
-  {
-   "title": "The $25B Eigenvector (2006) [pdf]",
-   "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-   "source": "Hacker News",
-   "date": "2027-01-01T00:33:49.000Z"
-  },
-  {
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-31T21:09:02.000Z"
+   "date": "2027-01-01T06:13:43.000Z"
   },
   {
    "title": "After 30 years, is the ANC’s domination of South African politics fading?",
@@ -174,12 +180,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
    "source": "Guardian World",
    "date": "2026-12-28T05:00:10.000Z"
-  },
-  {
-   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-   "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-   "source": "Guardian World",
-   "date": "2026-12-27T16:48:23.000Z"
   }
  ]
 }
